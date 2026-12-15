@@ -22,8 +22,9 @@ const AUDIENCE_LINKS = [
     href: "/brokers",
     label: "Brokers",
     sections: [
+      { href: "/brokers#step-down", label: "The step-down sale" },
+      { href: "/brokers#who", label: "Who to bring us" },
       { href: "/brokers#commission", label: "Your commission" },
-      { href: "/brokers#how-it-works", label: "How it works" },
       { href: "/brokers#faq", label: "FAQ" },
     ],
   },

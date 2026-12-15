@@ -4,8 +4,8 @@
  * Source of truth: the Coulter worksheet (DRAFT_v3), the updated Building Worksheet TEMPLATE, and the
  * positioning brief of December 15, 2026 with its same-day update. Change wording here, not on the pages.
  *
- * Claims rules: "more cash" is UPLIFT_RANGE, always hedged ("an estimated ... depending on the
- * building"; approved by Jack on December 15). The tax claim is only ever TAX_CLAIM ("up to 50%"). Partial cash-outs always carry "subject to available
+ * Claims rules: "more cash" is always "up to 25–50%" (UPLIFT), with "depending on the building"
+ * where there's room (approved by Jack on December 15). The tax claim is only ever TAX_CLAIM ("up to 50%"). Partial cash-outs always carry "subject to available
  * cash", and exiting in full is always the owner's choice.
  */
 
@@ -14,7 +14,13 @@ export const ONE_LINER =
 
 export const HEADLINE = "Take home more cash.";
 
-export const UPLIFT_RANGE = "25–50%";
+export const UPLIFT = "Up to 25–50%";
+
+export const TAGLINE = "Earn more from what you built";
+
+/** The problem statement, from the worksheet and broker deck. */
+export const PROBLEM =
+  "Selling your building gives you cash in your pocket, but only after a tax hit, and without capturing the upside you know your building still has. Plus, finding the right buyer can take time in today's rate environment.";
 
 export const WALK_AWAY =
   "Let us help you walk away with more. Middle Door Homes structures your sale to help you keep more of what you've built, using a tax-efficient step-down strategy, plus building improvements that you benefit from.";
@@ -37,7 +43,7 @@ export const FOUR_STEPS = [
   {
     step: "01",
     title: "Partner with Middle Door Homes",
-    body: "You move your building into a new LLC that you own and we manage. The move is structured to defer tax, and you become a passive investor.",
+    body: "You move your building into a new LLC, owned by you and managed by us. You become a passive investor, and the move is structured to defer tax.",
   },
   {
     step: "02",
@@ -46,13 +52,13 @@ export const FOUR_STEPS = [
   },
   {
     step: "03",
-    title: "We improve the building",
-    body: "We write a plan for your building and carry it out: rents to market as leases turn, tighter expenses, and renovations where they pay back. No new cash from you, and no day-to-day work.",
+    title: "We renovate for you",
+    body: "We write a plan for your building that shows exactly how we'll raise its income and value: a new bedroom, updated kitchens and baths, tightened expenses, or even new units. Our team handles the renovation and improves operations, without new cash from you. You stay fully passive, and benefit from the building's cash and increase in equity value.",
   },
   {
     step: "04",
-    title: "Exit on a tax-efficient schedule",
-    body: `${CASH_OUT_TERMS} Cash is taxed in the year you receive it, so spreading it out lets your CPA time gains around your tax bracket and other passive income or losses.`,
+    title: "You exit on a tax-efficient schedule",
+    body: "You sell in pieces to minimize your tax burden. Because you own the building through an LLC, you can cash out in parts to recognize gain over time, which often reduces your tax burden by recognizing gain in years of otherwise low income or loss. You decide when the building is sold, and cash out from year 3 onwards, on your schedule (partial cash-outs are subject to available cash).",
   },
 ];
 
@@ -81,7 +87,7 @@ export const CREDIBILITY = [
   { value: "20%+", label: "Return on $100M+ of capex" },
 ];
 
-/** The worksheet template's illustrative example (Middle Door Homes_Building Worksheet_TEMPLATE.pptx). */
+/** The live example from the broker deck (December 2026 v5): a 4-flat in Evanston. */
 export const EXAMPLE = {
   valueToday: "$600K",
   traditional: { cash: 460, taxes: 105, costs: 35 },
@@ -90,10 +96,18 @@ export const EXAMPLE = {
   uplift: "+40%",
   taxRateTraditional: "about 31%",
   taxRateStepDown: "about 15%",
+  headline: "+$185K (+40%) more cash, at about half the tax.",
+  /** Cash by year in the step-down sale, $K. */
+  byYear: [
+    { label: "Day one", cash: 95 },
+    { label: "Year 3", cash: 150 },
+    { label: "Year 4", cash: 140 },
+    { label: "Year 5 sale", cash: 260 },
+  ],
 };
 
 export const EXAMPLE_ASSUMPTIONS =
-  "Example figures assume a retired owner; step-down figures assume $25–50K a year of passive losses from other rentals, with totals running from no losses to $50K a year. Figures are round estimates and will differ for your building.";
+  "Assumptions, from a recent owner worksheet: a married couple with $60K of other income and $25K a year of losses; a $600K building today, with $100K taken on day one and the rest in years 3–5; a $250K renovation adding a bedroom to each of the 4 units, and the building sold in year 5 for about $1.2M; a $75K tax basis and $150K of past depreciation. Tax includes federal gains, depreciation recapture, NIIT and Illinois tax. Round estimates that will differ for your building.";
 
 export const DISCLAIMER =
   "For informational purposes only. Figures are illustrative estimates and will differ for your building. This is not an offer to sell or a solicitation to buy securities; any offer is made only through the contribution agreement and operating agreement for a specific property, to accredited investors, in reliance on an exemption from registration. Units in the LLC are not registered, have no public market, and may be transferred only as the operating agreement permits. Investment involves risk and returns are not guaranteed. Tax figures are estimates only and depend on your own facts; consult your CPA and attorney.";

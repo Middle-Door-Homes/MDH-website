@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Container } from "./ui";
-import { DISCLAIMER } from "@/lib/copy";
+import { DISCLAIMER, TAGLINE } from "@/lib/copy";
 
 export function Footer() {
   return (
@@ -9,6 +9,8 @@ export function Footer() {
         <div className="flex flex-col gap-3 text-sm text-[var(--mdh-subtle)] md:flex-row md:items-center md:justify-between">
           <div>
             &copy; {new Date().getFullYear()} Middle Door Homes
+            <span className="mx-2 text-[var(--mdh-line)]">|</span>
+            {TAGLINE}
             <span className="mx-2 text-[var(--mdh-line)]">|</span>
             1021 W Adams St, Suite 200-30, Chicago, IL 60607
           </div>

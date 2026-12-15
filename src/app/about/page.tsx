@@ -55,7 +55,7 @@ const PRINCIPLES = [
   },
   {
     title: "We earn when you do",
-    body: "Our share comes only from value we create above your starting value. We never take your existing equity.",
+    body: "Our share comes from value we create above your starting value. We never take your existing equity.",
   },
 ];
 

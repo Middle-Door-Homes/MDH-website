@@ -40,14 +40,16 @@ export function WhatWeDo() {
   );
 }
 
-/** Two doors: a traditional sale (closed) beside a step-down sale (open). */
-export function TwoDoors() {
+/** Three doors, as in the broker deck: traditional sale and keep managing (closed) either side of the step-down sale (open). */
+export function Doors({ audience = "owner" }: { audience?: "owner" | "client" }) {
+  const theirs = audience === "client" ? "their" : "your";
   const doors = [
-    { label: "Traditional sale", body: "One tax bill, sold as it stands today", mdh: false },
-    { label: "Step-down sale", body: "More cash, taken on your schedule", mdh: true },
+    { label: "Traditional sale", body: "Full tax burden, market wait", mdh: false },
+    { label: "Step-down sale", body: `More cash, on ${theirs} schedule`, mdh: true },
+    { label: "Keep managing", body: "Still the landlord", mdh: false },
   ];
   return (
-    <div className="grid border-y border-[var(--mdh-line)] md:grid-cols-2">
+    <div className="grid border-y border-[var(--mdh-line)] md:grid-cols-3">
       {doors.map((door) => (
         <div
           key={door.label}
@@ -118,6 +120,15 @@ export function CashComparison() {
           estimated cash, about {EXAMPLE.difference} more. Estimated tax on profit: {EXAMPLE.taxRateStepDown}, vs.{" "}
           {EXAMPLE.taxRateTraditional} in a traditional sale.
         </span>
+      </p>
+      <p className="text-[0.8rem] text-[var(--mdh-subtle)] lining-nums">
+        Step-down cash by year:{" "}
+        {EXAMPLE.byYear.map((y, i) => (
+          <span key={y.label}>
+            {i > 0 && " · "}
+            {y.label} +${y.cash}K
+          </span>
+        ))}
       </p>
       <p className="text-[0.75rem] leading-relaxed text-[var(--mdh-muted)]">{EXAMPLE_ASSUMPTIONS}</p>
     </div>

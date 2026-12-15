@@ -4,8 +4,8 @@ import Link from "next/link";
 import { Button, Container } from "@/components/ui";
 import { Reveal } from "@/components/reveal";
 import { LogoRow } from "@/components/logo-row";
-import { CashComparison, Disclaimer, FourSteps, TwoDoors, WhatWeDo } from "@/components/step-down";
-import { EXAMPLE, HEADLINE, TAX_CLAIM, UPLIFT_RANGE, WALK_AWAY, WHO_WE_ARE } from "@/lib/copy";
+import { CashComparison, Disclaimer, Doors, FourSteps, WhatWeDo } from "@/components/step-down";
+import { EXAMPLE, HEADLINE, PROBLEM, TAGLINE, TAX_CLAIM, UPLIFT, WALK_AWAY, WHO_WE_ARE } from "@/lib/copy";
 
 export const metadata: Metadata = {
   title: {
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
 const THREE_PROOFS = [
   {
     promise: "Take home more cash",
-    stat: UPLIFT_RANGE,
+    stat: UPLIFT,
     statLabel: "more cash, estimated",
     body: `Compared with a traditional sale, depending on the building. Spreading your sale over several years ${TAX_CLAIM}, and you benefit from the value we add.`,
   },
@@ -57,8 +57,8 @@ const AUDIENCE_CARDS = [
   {
     href: "/brokers",
     eyebrow: "For brokers",
-    title: "Get paid twice on the same building",
-    body: "Your commission is paid on day one under your listing agreement, and you keep the right to list the building when it sells.",
+    title: "Help your clients take home more cash",
+    body: "Use a step-down sale to help your clients transact for more in today's market, with your full commission in cash on day one.",
     cta: "How brokers work with us",
   },
   {
@@ -73,9 +73,10 @@ const AUDIENCE_CARDS = [
 const FIT = [
   "You plan to sell a multifamily building",
   "You have held it for years and built a large gain",
-  "Your debt is low relative to its value",
+  "Your debt is modest, generally under 50% of its value",
   "You manage it yourself, and you're ready to stop",
   "It needs work you don't want to take on",
+  "It's listed without the right offer, or a refi is coming due",
 ];
 
 
@@ -107,7 +108,7 @@ export default function Home() {
               <div className="hidden items-center gap-4 lg:flex">
                 <span className="h-px w-10" style={{ background: BRASS }} />
                 <p className="text-[0.72rem] font-medium uppercase tracking-[0.26em]" style={{ color: BRASS }}>
-                  Middle Door Homes
+                  {TAGLINE}
                 </p>
               </div>
               <h1 className="font-display text-balance text-[2rem] font-normal leading-[1.04] tracking-[-0.015em] text-white sm:text-[2.5rem] lg:mt-6 lg:text-[3rem] xl:text-[3.25rem]">
@@ -175,18 +176,17 @@ export default function Home() {
         <Container className="relative py-24 md:py-36">
           <Reveal>
             <p className="font-display mx-auto max-w-6xl text-balance text-center text-[1.7rem] font-normal leading-[1.18] tracking-[-0.01em] text-white lining-nums md:text-[1.95rem] xl:text-[2.3rem]">
-              Selling your building gives you cash in your pocket, but only after a tax hit, and without capturing the
-              upside you know your building still has.
+              {PROBLEM}
             </p>
           </Reveal>
         </Container>
       </section>
 
-      {/* Two doors */}
+      {/* Three doors */}
       <section className="bg-white py-14 md:py-20">
         <Container>
           <Reveal>
-          <TwoDoors />
+          <Doors />
           </Reveal>
         </Container>
       </section>

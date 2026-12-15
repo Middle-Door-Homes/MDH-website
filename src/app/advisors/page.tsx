@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { ClosingCta, Container, Eyebrow, Heading, PageHero, Section } from "@/components/ui";
 import { Disclaimer, FourSteps } from "@/components/step-down";
-import { TAX_CALLOUT, UPLIFT_RANGE } from "@/lib/copy";
+import { TAX_CALLOUT, UPLIFT } from "@/lib/copy";
 
 export const metadata: Metadata = {
   title: "For CPAs and Advisors: A Tax-Efficient Exit for Clients with Large Gains",
@@ -41,10 +41,16 @@ const TAX_MECHANICS = [
   },
 ];
 
+// From the broker deck's backup slide.
+TAX_MECHANICS.push({
+  title: "Why spreading lowers the rate",
+  body: "Tax rates climb with each year's income: 0% on the first ~$99K of income, then 15%, 18.8% and 23.8%, and past depreciation is taxed at up to 25%. A traditional sale stacks the gain in one year, so much of it lands in the top brackets. Spreading resets the brackets each year, and losses can offset each year's gain.",
+});
+
 const FOR_CLIENTS = [
   {
     title: "More cash after tax",
-    body: `An estimated ${UPLIFT_RANGE} more than a traditional sale, depending on the building. Spreading the sale over several years, and around other losses, has the potential to cut your client's effective tax rate by up to 50%.`,
+    body: `${UPLIFT} more than a traditional sale, depending on the building. Spreading the sale over several years, and around other losses, has the potential to cut your client's effective tax rate by up to 50%.`,
   },
   {
     title: "Gains timed to their tax picture",

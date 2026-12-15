@@ -3,7 +3,7 @@ import Image from "next/image";
 import { Button, ClosingCta, Container, Eyebrow, Heading, PageHero, Section } from "@/components/ui";
 import { FaqAccordion, type FaqGroup } from "@/components/faq";
 import { CashComparison, Disclaimer, ForYourCpa, FourSteps } from "@/components/step-down";
-import { CREDIBILITY, EXIT_TIMING, SELLER_FAQ, TAX_CLAIM, UPLIFT_RANGE } from "@/lib/copy";
+import { CREDIBILITY, EXIT_TIMING, PROBLEM, SELLER_FAQ, TAX_CLAIM, UPLIFT } from "@/lib/copy";
 
 export const metadata: Metadata = {
   title: "The Step-Down Sale for Property Owners",
@@ -31,7 +31,7 @@ const SITUATIONS = [
   {
     title: "Thinking about selling",
     body: "A step-down sale is built for owners who already plan to sell.",
-    number: `An estimated ${UPLIFT_RANGE} more cash than a traditional sale, depending on the building.`,
+    number: `${UPLIFT} more cash than a traditional sale, depending on the building.`,
   },
   {
     title: "Listed, but not selling",
@@ -53,7 +53,7 @@ const SITUATIONS = [
 const WHAT_YOU_GET = [
   {
     title: "More cash",
-    body: `An estimated ${UPLIFT_RANGE} more than a traditional sale, depending on the building. Spreading your sale ${TAX_CLAIM}, and you benefit from the value we add.`,
+    body: `${UPLIFT} more than a traditional sale, depending on the building. Spreading your sale ${TAX_CLAIM}, and you benefit from the value we add.`,
   },
   {
     title: "Tax spread over time",
@@ -159,8 +159,7 @@ export default function OwnersPage() {
       <Section tone="white">
         <Container>
           <p className="font-display max-w-4xl text-[1.15rem] leading-[1.45] text-[var(--mdh-title)] md:text-[1.4rem]">
-            Selling your building gives you cash in your pocket, but only after a tax hit, and without capturing the
-            upside you know your building still has.
+            {PROBLEM}
           </p>
           <CardGrid items={PROBLEMS} cols="md:grid-cols-3" />
         </Container>
@@ -303,9 +302,9 @@ export default function OwnersPage() {
                 {[
                   "You plan to sell a multifamily building",
                   "You've held it for years and built a large gain",
-                  "Your debt is low relative to the building's value",
+                  "Your debt is modest, generally under 50% of the building's value",
                   "The building needs work you don't want to take on",
-                  "You likely qualify as an accredited investor; most long-term owners do",
+                  "You qualify as an accredited investor",
                 ].map((item) => (
                   <li key={item} className="flex gap-2.5 text-[0.9rem] leading-relaxed text-[var(--mdh-ink)]">
                     <span className="mt-0.5 shrink-0 text-[#b8894f]">✓</span>
@@ -319,7 +318,7 @@ export default function OwnersPage() {
               <ul className="mt-3 space-y-2">
                 {[
                   "You need all of your cash at once",
-                  "Your mortgage is close to the building's value",
+                  "Your debt is well over half the building's value",
                   "You want to keep running the building yourself",
                 ].map((item) => (
                   <li key={item} className="flex gap-2.5 text-[0.9rem] leading-relaxed text-[var(--mdh-ink)]">

@@ -9,7 +9,7 @@ import {
   OwnershipDiagram,
   WhatWeDo,
 } from "@/components/step-down";
-import { CASH_OUT_TERMS, EXAMPLE, HOW_MDH_IS_PAID, TAX_CALLOUT, UPLIFT_RANGE } from "@/lib/copy";
+import { CASH_OUT_TERMS, EXAMPLE, HOW_MDH_IS_PAID, TAX_CALLOUT, UPLIFT } from "@/lib/copy";
 
 export const metadata: Metadata = {
   title: "How a Step-Down Sale Works",
@@ -61,7 +61,7 @@ export default function HowItWorksPage() {
         imageAlt="Greystone and brick buildings on a tree-lined street"
         stats={[
           { value: "Day one", label: "Take part of your cash" },
-          { value: UPLIFT_RANGE, label: "More cash, estimated" },
+          { value: UPLIFT, label: "More cash, estimated" },
           { value: TAX_CALLOUT.value, label: TAX_CALLOUT.title },
         ]}
       />
