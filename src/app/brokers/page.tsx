@@ -3,7 +3,7 @@ import Image from "next/image";
 import { ClosingCta, Container, Eyebrow, Heading, PageHero, Section } from "@/components/ui";
 import { FaqAccordion, type FaqGroup } from "@/components/faq";
 import { CashComparison, Disclaimer, Doors } from "@/components/step-down";
-import { EXAMPLE, SELLER_FAQ, TAX_CALLOUT } from "@/lib/copy";
+import { EXAMPLE, SELLER_FAQ, TAX_CALLOUT, UPLIFT } from "@/lib/copy";
 
 /*
  * Follows the broker deck (MDH Broker Introduction - December 2026 v5): the pitch is helping clients
@@ -162,9 +162,9 @@ export default function BrokersPage() {
         image="/images/nb-sixflat-front.jpg"
         imageAlt="Brick six-flat apartment building with a front garden"
         stats={[
-          { value: "Full commission", label: "Same as a traditional deal" },
+          { value: "Full commission", label: "Same as a traditional deal, and a second when it sells" },
           { value: "Day one", label: "Paid in cash" },
-          { value: TAX_CALLOUT.value, label: "Lower tax rate for your client" },
+          { value: UPLIFT, label: "More cash for your client" },
         ]}
       />
 
