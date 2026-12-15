@@ -69,7 +69,7 @@ export function Nav() {
         <div className="flex items-center justify-between gap-4">
           <Link
             href="/"
-            className="flex items-center gap-1"
+            className="flex items-center gap-2"
             aria-label="Middle Door Homes home"
             onClick={(e) => {
               if (pathname === "/") {
@@ -80,7 +80,7 @@ export function Nav() {
           >
             <span className="relative h-6 w-6 shrink-0">
               <Image
-                src="/images/logo-mark.png"
+                src="/images/mdh-mark.png"
                 alt="Middle Door Homes"
                 fill
                 priority
