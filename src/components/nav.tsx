@@ -80,7 +80,7 @@ export function Nav() {
           >
             <span className="relative h-6 w-6 shrink-0">
               <Image
-                src="/images/Logo.png"
+                src="/images/logo-mark.png"
                 alt="Middle Door Homes"
                 fill
                 priority
