@@ -14,7 +14,7 @@ export const metadata: Metadata = {
 const PROBLEMS = [
   {
     title: "The tax problem",
-    body: "Long-term owners of multifamily buildings carry decades of appreciation and depreciation. A traditional sale triggers capital gains and depreciation recapture together.",
+    body: "Multifamily owners with large gains carry built-up appreciation and depreciation. A traditional sale triggers capital gains and depreciation recapture together.",
   },
   {
     title: "The management burden",
@@ -85,7 +85,7 @@ const HOW_IT_WORKS = [
   {
     step: "01",
     title: "Spot a client with a large gain",
-    body: "Clients who own multifamily buildings, have held them long enough to carry meaningful embedded gains, and plan to sell.",
+    body: "Clients who own multifamily buildings with meaningful embedded gains, and are exploring their options.",
   },
   {
     step: "02",
@@ -117,7 +117,7 @@ export default function AdvisorsPage() {
     <main>
       <PageHero
         eyebrow="For CPAs and advisors"
-        title="A tax-efficient exit for clients who plan to sell."
+        title="A tax-efficient exit for clients with large gains."
         image="/images/nb-courtyard.jpg"
         imageAlt="Brick courtyard apartment building with a garden walkway"
         stats={[
@@ -131,7 +131,7 @@ export default function AdvisorsPage() {
       <Section tone="white">
         <Container>
           <p className="font-display max-w-3xl text-[1.3rem] font-normal leading-[1.3] tracking-[-0.01em] text-[var(--mdh-title)] md:text-[1.6rem]">
-            Many of your clients plan to sell a building they&apos;ve held for decades. A step-down sale lets them take
+            Many of your clients own a building with a large embedded gain. A step-down sale lets them take
             part of their cash on day one and the rest over several years, so gains can land in years that fit their
             bracket and passive losses.
           </p>
@@ -142,7 +142,7 @@ export default function AdvisorsPage() {
       <Section>
         <Container>
           <Eyebrow>The problem</Eyebrow>
-          <Heading className="mt-2">A traditional sale puts decades of gain into one tax year</Heading>
+          <Heading className="mt-2">A traditional sale puts the whole gain into one tax year</Heading>
           <CardGrid items={PROBLEMS} cols="md:grid-cols-3" />
         </Container>
       </Section>

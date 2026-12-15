@@ -40,7 +40,7 @@ const ECONOMICS = [
 const TWO_USES = [
   {
     label: "Step-down sale",
-    title: "For owners who plan to sell",
+    title: "For owners weighing a sale",
     body: "Especially buildings that need work, and listings that have gone stale. Take more cash than a traditional sale, on your schedule.",
   },
   {

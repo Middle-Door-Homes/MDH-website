@@ -3,7 +3,7 @@ import Image from "next/image";
 import { Button, ClosingCta, Container, Eyebrow, Heading, PageHero, Section } from "@/components/ui";
 import { FaqAccordion, type FaqGroup } from "@/components/faq";
 import { CashComparison, Disclaimer, ForYourCpa, FourSteps } from "@/components/step-down";
-import { CREDIBILITY, EXIT_TIMING, PROBLEM, SELLER_FAQ, TAX_CLAIM, UPLIFT } from "@/lib/copy";
+import { CREDIBILITY, EXIT_TIMING, OWNERS_WITH, PROBLEM, SELLER_FAQ, TAX_CLAIM, UPLIFT } from "@/lib/copy";
 
 export const metadata: Metadata = {
   title: "The Step-Down Sale for Property Owners",
@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 const PROBLEMS = [
   {
     title: "The tax hit",
-    body: "A traditional sale taxes decades of gain and depreciation in a single year, often on top of your other income.",
+    body: "A traditional sale taxes your whole gain and past depreciation in a single year, often on top of your other income.",
   },
   {
     title: "Upside left behind",
@@ -29,8 +29,8 @@ const PROBLEMS = [
 
 const SITUATIONS = [
   {
-    title: "Thinking about selling",
-    body: "A step-down sale is built for owners who already plan to sell.",
+    title: "Weighing a sale",
+    body: "You're exploring your options, and want to keep more of what you've built.",
     number: `${UPLIFT} more cash than a traditional sale, depending on the building.`,
   },
   {
@@ -297,21 +297,20 @@ export default function OwnersPage() {
           </div>
           <div className="mt-6 grid gap-x-12 gap-y-6 md:grid-cols-2">
             <div>
-              <h3 className="font-display text-[1.15rem] font-normal leading-snug text-[var(--mdh-title)]">Works best if:</h3>
+              <h3 className="font-display text-[1.15rem] font-normal leading-snug text-[var(--mdh-title)]">Another option for owners with any of these:</h3>
               <ul className="mt-3 space-y-2">
-                {[
-                  "You plan to sell a multifamily building",
-                  "You've held it for years and built a large gain",
-                  "Your debt is modest, generally under 50% of the building's value",
-                  "The building needs work you don't want to take on",
-                  "You qualify as an accredited investor",
-                ].map((item) => (
-                  <li key={item} className="flex gap-2.5 text-[0.9rem] leading-relaxed text-[var(--mdh-ink)]">
+                {OWNERS_WITH.map((item) => (
+                  <li key={item.title} className="flex gap-2.5 text-[0.9rem] leading-relaxed text-[var(--mdh-ink)]">
                     <span className="mt-0.5 shrink-0 text-[#b8894f]">✓</span>
-                    {item}
+                    <span>
+                      <span className="font-medium text-[var(--mdh-title)]">{item.title}:</span> {item.body}
+                    </span>
                   </li>
                 ))}
               </ul>
+              <p className="mt-4 text-[0.85rem] leading-relaxed text-[var(--mdh-subtle)]">
+                You&apos;ll also need to qualify as an accredited investor.
+              </p>
             </div>
             <div>
               <h3 className="font-display text-[1.15rem] font-normal leading-snug text-[var(--mdh-title)]">Probably not a fit if:</h3>

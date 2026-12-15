@@ -65,7 +65,7 @@ export default function AboutPage() {
       <PageHero
         eyebrow="About"
         title={ONE_LINER}
-        lead="A traditional sale taxes decades of gain in one year and leaves the upside to the next owner. We built Middle Door Homes to bring the step-down sale, common among large investors, to neighborhood multifamily real estate for the first time."
+        lead="A traditional sale taxes your whole gain in one year and leaves the upside to the next owner. We built Middle Door Homes to bring the step-down sale, common among large investors, to neighborhood multifamily real estate for the first time."
         image="/images/nb-garden-apartments.jpg"
         imageAlt="Two-story brick garden apartment building under mature oak trees"
       />

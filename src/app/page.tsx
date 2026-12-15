@@ -5,7 +5,7 @@ import { Button, Container } from "@/components/ui";
 import { Reveal } from "@/components/reveal";
 import { LogoRow } from "@/components/logo-row";
 import { CashComparison, Disclaimer, Doors, FourSteps, WhatWeDo } from "@/components/step-down";
-import { EXAMPLE, HEADLINE, PROBLEM, TAGLINE, TAX_CLAIM, UPLIFT, WALK_AWAY, WHO_WE_ARE } from "@/lib/copy";
+import { EXAMPLE, HEADLINE, OWNERS_WITH, PROBLEM, TAGLINE, TAX_CLAIM, UPLIFT, WALK_AWAY, WHO_WE_ARE } from "@/lib/copy";
 
 export const metadata: Metadata = {
   title: {
@@ -70,14 +70,6 @@ const AUDIENCE_CARDS = [
   },
 ];
 
-const FIT = [
-  "You plan to sell a multifamily building",
-  "You have held it for years and built a large gain",
-  "Your debt is modest, generally under 50% of its value",
-  "You manage it yourself, and you're ready to stop",
-  "It needs work you don't want to take on",
-  "It's listed without the right offer, or a refi is coming due",
-];
 
 
 const SERIF_H2 =
@@ -209,19 +201,20 @@ export default function Home() {
               <p className="text-[0.7rem] font-medium uppercase tracking-[0.2em]" style={{ color: BRASS }}>
                 Who this is for
               </p>
-              <h2 className={`mt-4 ${SERIF_H2}`}>Built for owners who are ready to sell</h2>
+              <h2 className={`mt-4 ${SERIF_H2}`}>Another option for owners with any of these</h2>
               <p className="mt-6 text-[0.98rem] leading-relaxed text-[var(--mdh-ink)] md:text-[1rem]">
-                You have built a large gain in your building. A traditional sale hands a big share of it to tax, and
-                leaves the upside you know is there to the next owner. A step-down sale lets you take cash today and over
-                time while we improve the building.
+                Instead of a traditional sale today, a step-down sale lets you take part of your cash on day one and
+                the rest on your schedule, while we improve the building.
               </p>
               <ul className="mt-8 border-t border-[var(--mdh-line)]">
-                {FIT.map((item) => (
-                  <li key={item} className="flex gap-3 border-b border-[var(--mdh-line)] py-4 text-[0.96rem] text-[var(--mdh-ink)]">
+                {OWNERS_WITH.map((item) => (
+                  <li key={item.title} className="flex gap-3 border-b border-[var(--mdh-line)] py-4 text-[0.96rem] text-[var(--mdh-ink)]">
                     <span style={{ color: BRASS }} aria-hidden>
                       &#10003;
                     </span>
-                    {item}
+                    <span>
+                      <span className="font-medium text-[var(--mdh-title)]">{item.title}:</span> {item.body}
+                    </span>
                   </li>
                 ))}
               </ul>

@@ -16,6 +16,16 @@ export const HEADLINE = "Take home more cash.";
 
 export const UPLIFT = "Up to 25–50%";
 
+/** "Another option for owners with" any of these: the broker deck's qualifying list, in the owner's voice. */
+export const OWNERS_WITH = [
+  { title: "A large gain", body: "Meaningful equity, and a significant tax bill if you sell" },
+  { title: "A stalled listing", body: "On the market without the right offer" },
+  { title: "Value left to capture", body: "Rents below market, or work you'd rather not take on" },
+  { title: "Management fatigue", body: "Ready to stop managing it" },
+  { title: "Modest debt", body: "Generally under 50% of the building's value" },
+  { title: "A refi coming due", body: "A loan maturing, and considering a sale instead" },
+];
+
 export const TAGLINE = "Earn more from what you built";
 
 /** The problem statement, from the worksheet and broker deck. */
