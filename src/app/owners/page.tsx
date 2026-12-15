@@ -294,7 +294,11 @@ export default function OwnersPage() {
           </div>
           <div className="mt-6 grid gap-x-12 gap-y-6 md:grid-cols-2">
             <div>
-              <h3 className="font-display text-[1.15rem] font-normal leading-snug text-[var(--mdh-title)]">Another option for owners with any of these:</h3>
+              <h3 className="font-display text-[1.15rem] font-normal leading-snug text-[var(--mdh-title)]">Another option for owners</h3>
+              <p className="mt-2 text-[0.9rem] leading-relaxed text-[var(--mdh-ink)]">
+                A step-down sale lets you take part of your cash on day one and the rest on your schedule, while we
+                improve the building.
+              </p>
               <ul className="mt-3 space-y-2">
                 {OWNERS_WITH.map((item) => (
                   <li key={item.title} className="flex gap-2.5 text-[0.9rem] leading-relaxed text-[var(--mdh-ink)]">
