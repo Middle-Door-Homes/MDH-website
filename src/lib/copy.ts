@@ -119,8 +119,9 @@ export const EXAMPLE = {
 export const EXAMPLE_ASSUMPTIONS =
   "Assumptions, from a recent owner worksheet: a married couple with $60K of other income and $25K a year of losses; a $600K building today, with $100K taken on day one and the rest in years 3–5; a $250K renovation adding a bedroom to each of the 4 units, and the building sold in year 5 for about $1.2M; a $75K tax basis and $150K of past depreciation. Tax includes federal gains, depreciation recapture, NIIT and Illinois tax. Round estimates that will differ for your building.";
 
+/** The worksheet and broker deck disclaimer, word for word ("a specific property" in place of "this property"). */
 export const DISCLAIMER =
-  "For informational purposes only. Figures are illustrative estimates and will differ for your building. This is not an offer to sell or a solicitation to buy securities; any offer is made only through the contribution agreement and operating agreement for a specific property, to accredited investors, in reliance on an exemption from registration. Units in the LLC are not registered, have no public market, and may be transferred only as the operating agreement permits. Investment involves risk and returns are not guaranteed. Tax figures are estimates only and depend on your own facts; consult your CPA and attorney.";
+  "Illustrative and for discussion only. Figures are round estimates and will differ for your building. This is not an offer to sell or a solicitation to buy securities; any offer is made only through the contribution agreement and operating agreement for a specific property, to accredited investors, in reliance on an exemption from registration. Units in the LLC are not registered, have no public market, and may be transferred only as the operating agreement permits. Investment involves risk and returns are not guaranteed. Tax figures are estimates only and depend on your own facts; consult your CPA and attorney.";
 
 export const HOW_MDH_IS_PAID =
   "A 1.5% annual fee on the building's net asset value, plus half of the value we create above the value we agree on at the start (net of debt & renovation costs). We never take your existing equity.";

@@ -181,9 +181,6 @@ export default function OwnersPage() {
               </div>
             ))}
           </div>
-          <p className="mt-4 text-[0.78rem] leading-relaxed text-[var(--mdh-muted)]">
-            Estimates. Figures will differ for your building.
-          </p>
         </Container>
       </Section>
 
