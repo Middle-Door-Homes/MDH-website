@@ -27,7 +27,7 @@ const THREE_PROOFS = [
     promise: "Start your exit today",
     stat: "Day one",
     statLabel: "take part of your cash",
-    body: "Take part of your cash as soon as your building moves into its LLC, and step out of landlord work the same day.",
+    body: "Take part of your cash on day one, and hand off tenants, repairs and leasing the same day.",
   },
   {
     promise: "Backed by operators",
