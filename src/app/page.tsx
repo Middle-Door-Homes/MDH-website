@@ -201,10 +201,10 @@ export default function Home() {
               <p className="text-[0.7rem] font-medium uppercase tracking-[0.2em]" style={{ color: BRASS }}>
                 Who this is for
               </p>
-              <h2 className={`mt-4 ${SERIF_H2}`}>Another option for owners with any of these</h2>
+              <h2 className={`mt-4 ${SERIF_H2}`}>Another option for owners</h2>
               <p className="mt-6 text-[0.98rem] leading-relaxed text-[var(--mdh-ink)] md:text-[1rem]">
-                Instead of a traditional sale today, a step-down sale lets you take part of your cash on day one and
-                the rest on your schedule, while we improve the building.
+                A step-down sale lets you take part of your cash on day one and the rest on your schedule, while we
+                improve the building.
               </p>
               <ul className="mt-8 border-t border-[var(--mdh-line)]">
                 {OWNERS_WITH.map((item) => (
