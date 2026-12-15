@@ -26,7 +26,7 @@ export const OWNERS_WITH = [
   { title: "A refi coming due", body: "A loan maturing, and considering a sale instead" },
 ];
 
-export const TAGLINE = "Earn more from what you built";
+export const TAGLINE = "Earn more from what you've built";
 
 /** The problem statement, from the worksheet and broker deck. */
 export const PROBLEM =
