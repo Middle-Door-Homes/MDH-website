@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { Container } from "./ui";
+import { DISCLAIMER } from "@/lib/copy";
 
 export function Footer() {
   return (
@@ -25,12 +26,7 @@ export function Footer() {
         </div>
 
         <p className="mt-5 max-w-4xl text-xs leading-relaxed text-[var(--mdh-muted)] md:text-sm">
-          For informational purposes only; not an offer to sell or solicitation to buy securities.
-          Forward-looking statements involve risks and uncertainties, and past performance does not
-          guarantee future results. Tax outcomes from a §721 exchange depend on your individual
-          circumstances, including cost basis, depreciation history, holding period, and state of
-          residence. This is not tax advice. Please consult your CPA, attorney, and financial
-          advisors before making any decisions.
+          {DISCLAIMER}
         </p>
       </Container>
     </footer>

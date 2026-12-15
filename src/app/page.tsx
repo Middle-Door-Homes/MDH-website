@@ -1,44 +1,40 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { Button, Container, DoorIcon } from "@/components/ui";
+import { Button, Container } from "@/components/ui";
 import { Reveal } from "@/components/reveal";
 import { LogoRow } from "@/components/logo-row";
+import { CashComparison, Disclaimer, FourSteps, TwoDoors, WhatWeDo } from "@/components/step-down";
+import { EXAMPLE, HEADLINE, TAX_CLAIM, UPLIFT_RANGE, WALK_AWAY, WHO_WE_ARE } from "@/lib/copy";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Middle Door Homes | 721 Exchange for Multifamily Owners",
+    absolute: "Middle Door Homes | Take home more cash when you sell your building",
   },
   description:
-    "Middle Door Homes lets multifamily owners keep owning their building as passive investors through a §721 exchange: the tax deferred, the management handed off, and a share of the growth.",
+    "We help long-term property owners maximize their cash when they sell their building. Take part of your cash on day one and cash out the rest on your schedule.",
   alternates: { canonical: "/" },
 };
 
 const THREE_PROOFS = [
   {
-    promise: "Keep your equity working",
-    stat: "0%",
-    statLabel: "taxes at closing",
-    body: "Your capital gains bill is deferred, so your full equity stays invested.",
+    promise: "Take home more cash",
+    stat: UPLIFT_RANGE,
+    statLabel: "more cash, estimated",
+    body: `Compared with a traditional sale, depending on the building. Spreading your sale over several years ${TAX_CLAIM}, and you benefit from the value we add.`,
   },
   {
-    promise: "Hand off the work",
-    stat: "Day 1",
-    statLabel: "passive from closing",
-    body: "We take over tenants, repairs, and leasing. You collect regular distributions.",
+    promise: "Start your exit today",
+    stat: "Day one",
+    statLabel: "take part of your cash",
+    body: "Take part of your cash as soon as your building moves into its LLC, and step out of landlord work the same day.",
   },
   {
-    promise: "Grow your building's value",
+    promise: "Backed by operators",
     stat: "30,000+",
-    statLabel: "units of experience",
-    body: "Our team handles operations and renovations, working to grow your building's value. You share in that growth.",
+    statLabel: "units owned and operated",
+    body: "Our team improves operations and renovates where it pays back, so your building is worth more when you cash out.",
   },
-];
-
-const THREE_DOORS = [
-  { label: "Sell", body: "30-40% of gains lost to tax", mdh: false },
-  { label: "Middle Door", body: "Passive ownership", mdh: true },
-  { label: "Hold", body: "Ongoing management", mdh: false },
 ];
 
 const TEAM = [
@@ -54,50 +50,32 @@ const AUDIENCE_CARDS = [
   {
     href: "/owners",
     eyebrow: "For property owners",
-    title: "Keep owning your building, without the work",
-    body: "Partner with Middle Door: defer the tax, hand off the management, and share in your building's growth.",
-    cta: "Learn how it works",
+    title: "Take home more cash when you sell",
+    body: "Take part of your cash on day one, step out of landlord work today, and cash out the rest on your schedule.",
+    cta: "See what you could take home",
   },
   {
     href: "/brokers",
     eyebrow: "For brokers",
-    title: "A partnership instead of a sale, with your commission unchanged",
-    body: "The price and your commission are the same either way, paid in cash at closing. Your seller keeps owning the building, passively, with the tax deferred.",
+    title: "Get paid twice on the same building",
+    body: "Your commission is paid on day one under your listing agreement, and you keep the right to list the building when it sells.",
     cta: "How brokers work with us",
   },
   {
     href: "/advisors",
-    eyebrow: "For financial advisors",
-    title: "A tax-efficient next step for clients' real estate",
-    body: "Help clients with large gains move from active landlord to passive owner, without triggering a taxable event.",
-    cta: "How advisors work with us",
-  },
-];
-
-const HOW_IT_WORKS = [
-  {
-    step: "01",
-    title: "Partner with Middle Door",
-    body: "Your building goes into its own partnership, with you as the owner and Middle Door as the operating partner. No capital gains tax is due at closing.",
-  },
-  {
-    step: "02",
-    title: "We take over the day to day",
-    body: "Tenants, repairs, leasing, financing needs, and renovations become our job. You are a passive investor from the day we close.",
-  },
-  {
-    step: "03",
-    title: "Your equity keeps working",
-    body: "You collect regular distributions while we work to grow your building's value, and you share in that growth.",
+    eyebrow: "For CPAs and advisors",
+    title: "A tax-efficient exit for clients with large gains",
+    body: "Help clients spread a sale across tax years and time their gains around their bracket and passive losses.",
+    cta: "The tax mechanics",
   },
 ];
 
 const FIT = [
-  "Own one or more 2-49 unit multifamily buildings",
-  "Held 5+ years, with a large gain built up",
-  "Want passive income and long-term upside",
-  "Looking for a tax-efficient way out",
-  "Ready to hand off the day-to-day",
+  "You plan to sell a multifamily building",
+  "You have held it for years and built a large gain",
+  "Your debt is low relative to its value",
+  "You manage it yourself, and you're ready to stop",
+  "It needs work you don't want to take on",
 ];
 
 
@@ -133,10 +111,10 @@ export default function Home() {
                 </p>
               </div>
               <h1 className="font-display text-balance text-[2rem] font-normal leading-[1.04] tracking-[-0.015em] text-white sm:text-[2.5rem] lg:mt-6 lg:text-[3rem] xl:text-[3.25rem]">
-                Your building&rsquo;s next chapter
+                {HEADLINE}
               </h1>
               <p className="mt-5 text-[0.98rem] font-light leading-relaxed text-white/80 md:mt-7 md:text-[1.15rem]">
-                The middle door between selling and holding. Keep your equity, hand off the management, and defer the tax.
+                {WALK_AWAY}
               </p>
               <div className="mt-9 flex flex-wrap items-center gap-x-7 gap-y-4 md:mt-10">
                 <Link
@@ -152,8 +130,8 @@ export default function Home() {
                 >
                   Call us<span className="ml-2 hidden text-white/70 sm:inline">(708) 412-6898</span>
                 </a>
-                <Link href="#how-it-works" className="text-sm font-medium text-white/80 transition hover:text-white">
-                  How it works &rarr;
+                <Link href="/how-it-works" className="text-sm font-medium text-white/80 transition hover:text-white">
+                  How a step-down sale works &rarr;
                 </Link>
               </div>
             </div>
@@ -197,46 +175,18 @@ export default function Home() {
         <Container className="relative py-24 md:py-36">
           <Reveal>
             <p className="font-display mx-auto max-w-6xl text-balance text-center text-[1.7rem] font-normal leading-[1.18] tracking-[-0.01em] text-white lining-nums md:text-[1.95rem] xl:text-[2.3rem]">
-              Selling costs you 30-40% of your gains. Holding keeps you a landlord. Middle Door Homes is the third option.
+              Selling your building gives you cash in your pocket, but only after a tax hit, and without capturing the
+              upside you know your building still has.
             </p>
           </Reveal>
         </Container>
       </section>
 
-      {/* Three doors */}
+      {/* Two doors */}
       <section className="bg-white py-14 md:py-20">
         <Container>
           <Reveal>
-          <div className="grid border-y border-[var(--mdh-line)] md:grid-cols-3">
-            {THREE_DOORS.map((door, i) => (
-              <div
-                key={door.label}
-                className={`flex items-center gap-5 px-5 py-6 text-left md:flex-col md:gap-0 md:px-8 md:py-16 md:text-center ${
-                  door.mdh
-                    ? "bg-[var(--mdh-ink)]"
-                    : i < THREE_DOORS.length - 1
-                      ? "border-b border-[var(--mdh-line)] md:border-b-0"
-                      : ""
-                }`}
-              >
-                <DoorIcon
-                  open={door.mdh}
-                  className={`h-12 w-9 shrink-0 md:h-20 md:w-14 ${door.mdh ? "text-[#b8894f]" : "text-[#9aa3ad]"}`}
-                />
-                <div>
-                  <p
-                    className={`text-[0.7rem] font-medium uppercase tracking-[0.2em] md:mt-5 ${door.mdh ? "" : "text-[var(--mdh-subtle)]"}`}
-                    style={door.mdh ? { color: BRASS } : undefined}
-                  >
-                    {door.label}
-                  </p>
-                  <p className={`font-display mt-1.5 text-[1.1rem] leading-snug lining-nums md:mx-auto md:mt-4 md:max-w-[18ch] md:text-[1.25rem] xl:text-[1.35rem] ${door.mdh ? "text-white" : "text-[var(--mdh-title)]"}`}>
-                    {door.body}
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
+          <TwoDoors />
           </Reveal>
         </Container>
       </section>
@@ -259,11 +209,11 @@ export default function Home() {
               <p className="text-[0.7rem] font-medium uppercase tracking-[0.2em]" style={{ color: BRASS }}>
                 Who this is for
               </p>
-              <h2 className={`mt-4 ${SERIF_H2}`}>Built for investors who have earned a better next chapter</h2>
+              <h2 className={`mt-4 ${SERIF_H2}`}>Built for owners who are ready to sell</h2>
               <p className="mt-6 text-[0.98rem] leading-relaxed text-[var(--mdh-ink)] md:text-[1rem]">
-                You have built meaningful equity in your building. A traditional sale gives up 30-40% of your gains to
-                tax. Holding keeps tenants, maintenance, and debt on your plate. Middle Door Homes offers a third option:
-                keep owning your building, as a passive investor.
+                You have built a large gain in your building. A traditional sale hands a big share of it to tax, and
+                leaves the upside you know is there to the next owner. A step-down sale lets you take cash today and over
+                time while we improve the building.
               </p>
               <ul className="mt-8 border-t border-[var(--mdh-line)]">
                 {FIT.map((item) => (
@@ -293,42 +243,21 @@ export default function Home() {
                   </p>
                 </div>
                 <h2 className="font-display mt-5 text-[1.75rem] font-normal leading-[1.08] tracking-[-0.01em] text-[var(--mdh-title)] lining-nums md:text-[1.95rem] xl:text-[2.1rem]">
-                  On a $1M building, about $200K more of your equity keeps working.
+                  On a {EXAMPLE.valueToday} building, about {EXAMPLE.difference} more cash.
                 </h2>
                 <p className="mt-6 text-[0.96rem] leading-relaxed text-[var(--mdh-ink)]">
-                  Same building, same mortgage payoff, same closing costs. The difference is the tax you do not pay at
-                  closing.
+                  Same building. A step-down sale spreads the tax over several years and adds the value our plan creates.
                 </p>
+                <div className="mt-8">
+                  <Link
+                    href="/contact"
+                    className="inline-flex items-center justify-center rounded-full bg-[var(--mdh-ink)] px-6 py-3 text-sm font-medium text-white transition hover:bg-[var(--mdh-ink-soft)]"
+                  >
+                    Get your building&apos;s numbers &rarr;
+                  </Link>
+                </div>
               </div>
-              <div className="space-y-9">
-                {[
-                  { label: "Sell for cash", value: "$540K", pct: 54, mdh: false },
-                  { label: "Contribute to Middle Door", value: "$740K", pct: 74, mdh: true },
-                ].map((bar) => (
-                  <div key={bar.label}>
-                    <div className="flex items-baseline justify-between">
-                      <p className="text-[0.75rem] font-medium uppercase tracking-[0.18em] text-[var(--mdh-subtle)]">{bar.label}</p>
-                      <p className="font-display text-[1.75rem] leading-none text-[var(--mdh-title)] lining-nums md:text-[1.75rem]">{bar.value}</p>
-                    </div>
-                    <div className="mt-4 h-3 w-full bg-[var(--mdh-title)]/10">
-                      <div
-                        className="h-full"
-                        style={{ width: `${bar.pct}%`, background: bar.mdh ? BRASS : "rgba(39,79,108,0.45)" }}
-                      />
-                    </div>
-                  </div>
-                ))}
-                <p className="text-[0.92rem] text-[var(--mdh-ink)]">
-                  <span className="font-display text-[1.35rem] [font-variant-numeric:lining-nums]" style={{ color: BRASS }}>+$200K</span>
-                  <span className="ml-3">of equity preserved.</span>
-                </p>
-                <Link
-                  href="/owners#calculator"
-                  className="inline-flex items-center justify-center rounded-full bg-[var(--mdh-ink)] px-6 py-3 text-sm font-medium text-white transition hover:bg-[var(--mdh-ink-soft)]"
-                >
-                  Run your own numbers &rarr;
-                </Link>
-              </div>
+              <CashComparison />
             </div>
           </Reveal>
         </Container>
@@ -342,30 +271,36 @@ export default function Home() {
           <div className="grid gap-8 lg:grid-cols-2 lg:items-end lg:gap-16">
             <div>
               <p className="text-[0.7rem] font-medium uppercase tracking-[0.2em]" style={{ color: BRASS }}>
-                The 721 exchange
+                How it works
               </p>
-              <h2 className={`mt-4 ${SERIF_H2}`}>Three steps to passive ownership</h2>
+              <h2 className={`mt-4 ${SERIF_H2}`}>Maximizing your cash through a step-down sale</h2>
             </div>
             <p className="text-[0.98rem] leading-relaxed text-[var(--mdh-ink)] md:text-[1rem]">
-              Partner with Middle Door and keep owning your building. Through a §721 exchange, the institutional real
-              estate tool we bring to neighborhood multifamily, your capital gains bill is deferred. It is the same tool
-              large REITs have used for decades to buy from owners who did not want to sell.
+              Step-down sales are common for large investors; we bring this tool to neighborhood multifamily real estate
+              for the first time. You remain a passive owner, and can take cash out as it works for you.
             </p>
           </div>
-          <div className="mt-12 grid gap-10 md:grid-cols-3 md:gap-10">
-            {HOW_IT_WORKS.map((item) => (
-              <div key={item.step} className="border-t-2 pt-6" style={{ borderColor: BRASS }}>
-                <p className="font-display text-[2.2rem] leading-none lining-nums" style={{ color: BRASS }}>
-                  {item.step}
-                </p>
-                <p className="font-display mt-4 text-[1.15rem] font-normal leading-snug text-[var(--mdh-title)]">{item.title}</p>
-                <p className="mt-3 text-[0.95rem] leading-relaxed text-[var(--mdh-ink)]">{item.body}</p>
-              </div>
-            ))}
+          <div className="mt-12">
+            <FourSteps />
           </div>
           <div className="mt-12">
-            <Button href="/owners">The full owner overview</Button>
+            <Button href="/how-it-works">How a step-down sale works</Button>
           </div>
+          </Reveal>
+        </Container>
+      </section>
+
+      {/* What we do */}
+      <section className="bg-white py-14 md:py-20">
+        <Container>
+          <Reveal>
+            <p className="text-[0.7rem] font-medium uppercase tracking-[0.2em]" style={{ color: BRASS }}>
+              What we do
+            </p>
+            <h2 className={`mt-4 ${SERIF_H2}`}>We raise your building&apos;s value before you cash out</h2>
+            <div className="mt-10">
+              <WhatWeDo />
+            </div>
           </Reveal>
         </Container>
       </section>
@@ -385,9 +320,11 @@ export default function Home() {
                 Billions of dollars of institutional housing experience
               </h2>
               <p className="mt-6 text-[0.98rem] leading-relaxed text-white/75 md:text-[1rem]">
-                Our team has operated 30,000+ units across some of the largest residential platforms in the country. We
-                built Middle Door to bring that institutional playbook to multifamily owners, and to offer them a
-                structure that, until now, only large real estate institutions used.
+                {WHO_WE_ARE}
+              </p>
+              <p className="mt-4 text-[0.98rem] leading-relaxed text-white/75 md:text-[1rem]">
+                Our team has owned and operated 30,000+ units, managed a $10 billion+ residential portfolio, and earned
+                20%+ returns on $100M+ of capex. We bring that playbook to neighborhood multifamily.
               </p>
             </div>
             <div className="grid grid-cols-1 gap-x-6 gap-y-6 self-center sm:grid-cols-2 sm:gap-y-8">
@@ -454,6 +391,12 @@ export default function Home() {
         </Container>
       </section>
 
+      <section className="pb-12">
+        <Container>
+          <Disclaimer className="max-w-5xl border-t border-[var(--mdh-line)] pt-6" />
+        </Container>
+      </section>
+
       {/* Closing over a full-width photo */}
       <section className="relative overflow-hidden">
         <Image
@@ -468,10 +411,10 @@ export default function Home() {
         <Container className="relative py-24 md:py-32">
           <div className="mx-auto max-w-5xl text-center">
             <h2 className="font-display text-balance text-[1.75rem] font-normal leading-[1.1] tracking-[-0.01em] text-white md:text-[1.95rem] xl:text-[2.1rem]">
-              You built something real. Let&apos;s make sure it keeps working for you.
+              You built something real. Take home more of it.
             </h2>
             <p className="mt-5 text-[0.98rem] leading-relaxed text-white/80">
-              Send us an address for a personalized valuation and proposal.
+              Send us an address, and we&apos;ll show you what a step-down sale could mean for your building.
             </p>
             <div className="mt-9">
               <Link

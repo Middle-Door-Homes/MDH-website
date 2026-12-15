@@ -11,8 +11,9 @@ const AUDIENCE_LINKS = [
     href: "/owners",
     label: "Owners",
     sections: [
-      { href: "/owners#solution", label: "The 721 exchange" },
-      { href: "/owners#qualifies", label: "Who qualifies" },
+      { href: "/how-it-works", label: "How a step-down sale works" },
+      { href: "/how-it-works#compare", label: "Traditional vs. step-down" },
+      { href: "/owners#fit", label: "Is it a fit?" },
       { href: "/owners#process", label: "The process" },
       { href: "/owners#faq", label: "FAQ" },
     ],
@@ -28,9 +29,9 @@ const AUDIENCE_LINKS = [
   },
   {
     href: "/advisors",
-    label: "Advisors",
+    label: "CPAs & advisors",
     sections: [
-      { href: "/advisors#solution", label: "The 721 exchange" },
+      { href: "/advisors#tax", label: "The tax mechanics" },
       { href: "/advisors#who-we-work-with", label: "Who we work with" },
       { href: "/advisors#how-it-works", label: "How it works" },
     ],
@@ -38,6 +39,7 @@ const AUDIENCE_LINKS = [
 ];
 
 const COMPANY_LINKS = [
+  { href: "/how-it-works", label: "How it works" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
 ];

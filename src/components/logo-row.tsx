@@ -2,6 +2,7 @@
 const LOGOS = [
   { name: "Home Partners of America", file: "home-partners.svg", h: 22 },
   { name: "Invitation Homes", file: "invitation-homes.svg", h: 18 },
+  { name: "Morgan Stanley", file: "morgan-stanley.svg", h: 17 },
   { name: "LaSalle Investment Management", file: "lasalle.svg", h: 18 },
   { name: "BCG", file: "bcg.svg", h: 17 },
   { name: "CBRE", file: "cbre.svg", h: 16 },

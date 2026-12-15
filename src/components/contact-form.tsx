@@ -41,7 +41,7 @@ export function ContactForm() {
       <div className="rounded-xl border border-[var(--mdh-line)] bg-white p-6">
         <p className="font-medium text-[var(--mdh-title)]">Thank you. We have your building.</p>
         <p className="mt-2 text-[0.92rem] leading-relaxed text-[var(--mdh-ink)]">
-          We will come back to you with a personalized valuation and proposal.
+          We&apos;ll come back with your building worksheet: your estimated cash in a traditional sale and a step-down sale.
         </p>
       </div>
     );
@@ -68,6 +68,15 @@ export function ContactForm() {
       <label className="block sm:col-span-2">
         <span className={labelClass}>Building address *</span>
         <input name="address" required autoComplete="street-address" className={inputClass} />
+      </label>
+      <label className="block sm:col-span-2">
+        <span className={labelClass}>Is the building listed for sale today?</span>
+        <select name="listed" defaultValue="" className={inputClass}>
+          <option value="">Choose one</option>
+          <option value="Not listed">Not listed</option>
+          <option value="Listed">Listed</option>
+          <option value="I'm the listing broker">I&apos;m the listing broker</option>
+        </select>
       </label>
       <label className="block sm:col-span-2">
         <span className={labelClass}>What&apos;s prompting this?</span>

@@ -1,170 +1,163 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { ClosingCta, Container, Eyebrow, Heading, PageHero, Section } from "@/components/ui";
+import { Disclaimer, FourSteps } from "@/components/step-down";
+import { TAX_CALLOUT, UPLIFT_RANGE } from "@/lib/copy";
 
 export const metadata: Metadata = {
-  title: "For Financial Advisors: 721 Exchange for Your Clients",
+  title: "For CPAs and Advisors: A Tax-Efficient Exit for Clients with Large Gains",
   description:
-    "Help clients keep owning their building as passive investors through a §721 exchange: no tax event, no replacement property, and no management. Partner with Middle Door Homes.",
+    "A step-down sale lets clients sell a building over several years, so gains can be timed around their tax bracket and passive losses.",
   alternates: { canonical: "/advisors" },
 };
 
-const STATS = [
-  { value: "0%", label: "Taxes at closing" },
-  { value: "100%", label: "Equity preserved" },
-  { value: "30,000+", label: "Units of experience" },
+const PROBLEMS = [
+  {
+    title: "The tax problem",
+    body: "Long-term owners of multifamily buildings carry decades of appreciation and depreciation. A traditional sale triggers capital gains and depreciation recapture together.",
+  },
+  {
+    title: "The management burden",
+    body: "Owning a building often means being its manager. For clients nearing retirement or planning their estate, that is the part they want to hand off.",
+  },
+  {
+    title: "One tax year",
+    body: "A traditional sale recognizes the whole gain at once, often on top of the client's other income.",
+  },
 ];
 
-const FOR_YOU = [
+const TAX_MECHANICS = [
   {
-    title: "A solution to a persistent problem",
-    body: "Many high-net-worth clients carry concentrated real estate positions they cannot easily exit. The 721 exchange gives you a tax-efficient answer: one most clients have never heard of.",
+    title: "Tax and structure",
+    body: "The building moves into a new LLC through a Section 721 contribution, which is structured to defer tax. Spreading cash-outs from year 3 onwards lets you time your client's gains around their tax bracket and any other passive income or losses.",
   },
   {
-    title: "Strengthens your advisory relationship",
-    body: "Introducing a strategy that protects your client from losing 30-40% of their gains to tax at exit positions you as a proactive, comprehensive advisor, not just a portfolio manager.",
+    title: "Your client's equity",
+    body: "The building's starting value is agreed up front and stays theirs. Renovations are financed inside the LLC with no cash from your client. MDH earns a 1.5% annual fee on net asset value plus half of any value we create above the starting value. All terms are clearly shared before signing.",
   },
   {
-    title: "Simple referral, no complexity",
-    body: "You make the introduction. We handle the education, structuring, and transaction. Your relationship with your client stays intact throughout.",
+    title: "Your client's role & timing",
+    body: "Your client stays fully passive on day-to-day operational work and can take out partial cash on day one. From year 3, they can cash out part of their stake once a year (subject to available cash). They can always choose to exit in full, and they decide when the building is sold.",
   },
 ];
 
 const FOR_CLIENTS = [
   {
-    title: "Capital preservation",
-    body: "A §721 exchange defers capital gains and depreciation recapture entirely. Your client's full equity basis rolls forward intact with no tax haircut at transition.",
+    title: "More cash after tax",
+    body: `An estimated ${UPLIFT_RANGE} more than a traditional sale, depending on the building. Spreading the sale over several years, and around other losses, has the potential to cut your client's effective tax rate by up to 50%.`,
   },
   {
-    title: "Income-producing passive ownership",
-    body: "Your client keeps their building, with distributions and professional operations replacing all landlord responsibilities.",
+    title: "Gains timed to their tax picture",
+    body: "You and your client choose the year of each cash-out, around their bracket and any passive losses from other rentals.",
   },
   {
-    title: "Estate planning benefit",
-    body: "Ownership units can pass to heirs with a step-up in cost basis, potentially eliminating the deferred tax liability entirely, a meaningful tool in your client's broader wealth plan.",
+    title: "An estate option",
+    body: "Some owners keep the LLC and pass the building to heirs, generally with a stepped-up basis, so the deferred tax may never be due.",
   },
 ];
 
 const WHO_WE_WORK_WITH = [
   {
-    title: "Wealth managers & RIAs",
-    body: "Clients with significant real estate equity often hold an outsized share of their net worth in one building. The 721 exchange makes that position passive, with an option to diversify later.",
+    title: "CPAs & tax advisors",
+    body: "You understand the embedded-gain problem better than anyone. A step-down sale gives you control over when your client recognizes it. We coordinate with you throughout.",
   },
   {
-    title: "CPAs & tax advisors",
-    body: "You understand the embedded gain problem better than anyone. We translate that into a structure your client can actually execute. We coordinate with you throughout.",
+    title: "Wealth managers & RIAs",
+    body: "Clients often hold an outsized share of their net worth in one building. A step-down sale lets them convert that position to cash over several years.",
   },
   {
     title: "Estate planning attorneys",
-    body: "For clients thinking about succession and legacy, the 721 exchange defers the tax liability and puts the building under professional management.",
+    body: "For clients thinking about succession, a step-down sale puts the building under professional management and keeps a stepped-up basis on the table.",
   },
   {
     title: "Financial planners",
-    body: "Clients with meaningful real estate equity and no tax-efficient way to step back from it. The 721 exchange gives them a structure their position has earned.",
+    body: "For clients with meaningful real estate equity who want to step back from it, a step-down sale gives them a tax-efficient way out on their schedule.",
   },
 ];
 
 const HOW_IT_WORKS = [
   {
     step: "01",
-    title: "Identify a client with embedded gains",
-    body: "Think about clients who own multifamily buildings and have held long enough to carry meaningful embedded gains, but have no tax-efficient way out.",
+    title: "Spot a client with a large gain",
+    body: "Clients who own multifamily buildings, have held them long enough to carry meaningful embedded gains, and plan to sell.",
   },
   {
     step: "02",
     title: "Make the introduction",
-    body: "Connect them with Middle Door. We handle the educational conversation, explaining the 721 exchange structure and whether it is the right fit for their situation.",
+    body: "We walk you and your client through the building worksheet and the operating agreement terms.",
   },
   {
     step: "03",
     title: "We coordinate with you throughout",
-    body: "You stay informed and involved, we handle the transaction, and your client relationship stays yours.",
+    body: "You plan the timing of each cash-out with your client. We handle the transaction, and your client relationship stays yours.",
   },
 ];
+
+function CardGrid({ items, cols }: { items: { title: string; body: string }[]; cols: string }) {
+  return (
+    <div className={`mt-6 grid gap-x-12 gap-y-2 ${cols}`}>
+      {items.map((item) => (
+        <div key={item.title} className="border-t border-[var(--mdh-line)] pt-5">
+          <h3 className="font-display text-[1.15rem] font-normal leading-snug text-[var(--mdh-title)]">{item.title}</h3>
+          <p className="mt-2 text-[0.9rem] leading-relaxed text-[var(--mdh-ink)]">{item.body}</p>
+        </div>
+      ))}
+    </div>
+  );
+}
 
 export default function AdvisorsPage() {
   return (
     <main>
       <PageHero
-        eyebrow="For financial advisors"
-        title="A better structure for clients with gains they want to protect."
+        eyebrow="For CPAs and advisors"
+        title="A tax-efficient exit for clients who plan to sell."
         image="/images/nb-courtyard.jpg"
         imageAlt="Brick courtyard apartment building with a garden walkway"
-        stats={STATS}
+        stats={[
+          { value: "Year 3+", label: "Cash out fully, on their schedule" },
+          { value: TAX_CALLOUT.value, label: TAX_CALLOUT.title },
+          { value: "30,000+", label: "Units owned and operated" },
+        ]}
       />
 
       {/* Pitch */}
       <Section tone="white">
         <Container>
-          <div className="">
-            <p className="font-display max-w-3xl text-[1.3rem] font-normal leading-[1.3] tracking-[-0.01em] text-[var(--mdh-title)] md:text-[1.6rem]">
-              Many of your clients have built meaningful equity in a building they no longer want to run. We let them keep owning it, as passive investors, with the tax deferred.
-            </p>
-          </div>
+          <p className="font-display max-w-3xl text-[1.3rem] font-normal leading-[1.3] tracking-[-0.01em] text-[var(--mdh-title)] md:text-[1.6rem]">
+            Many of your clients plan to sell a building they&apos;ve held for decades. A step-down sale lets them take
+            part of their cash on day one and the rest over several years, so gains can land in years that fit their
+            bracket and passive losses.
+          </p>
         </Container>
       </Section>
 
-      {/* The problem */}
+      {/* Problem */}
       <Section>
         <Container>
-          <div className="">
-            <Eyebrow>The problem</Eyebrow>
-            <Heading className="mt-2">Clients stuck in real estate</Heading>
-            <div className="mt-5 grid gap-x-12 gap-y-2 md:grid-cols-3">
-              <div className="border-t border-[var(--mdh-line)] pt-5">
-                <h3 className="font-display text-[1.15rem] font-normal leading-snug text-[var(--mdh-title)]">The tax problem</h3>
-                <p className="mt-2 text-[0.9rem] leading-relaxed text-[var(--mdh-ink)]">
-                  Long-term owners of multifamily buildings carry decades of appreciation
-                  and depreciation. A sale typically triggers a combined tax liability of
-                  30-40% of their gains.
-                </p>
-              </div>
-              <div className="border-t border-[var(--mdh-line)] pt-5">
-                <h3 className="font-display text-[1.15rem] font-normal leading-snug text-[var(--mdh-title)]">The management burden</h3>
-                <p className="mt-2 text-[0.9rem] leading-relaxed text-[var(--mdh-ink)]">
-                  Owning a building often means being its manager. For clients nearing retirement or
-                  estate planning, that is the part they want to hand off.
-                </p>
-              </div>
-              <div className="border-t border-[var(--mdh-line)] pt-5">
-                <h3 className="font-display text-[1.15rem] font-normal leading-snug text-[var(--mdh-title)]">No better structure</h3>
-                <p className="mt-2 text-[0.9rem] leading-relaxed text-[var(--mdh-ink)]">
-                  A 1031 exchange just replaces one building with another. Selling gives up
-                  30-40% of the gains to tax. For most clients, there has simply never been a structure
-                  that preserves their equity and takes the work off their plate.
-                </p>
-              </div>
-            </div>
-          </div>
+          <Eyebrow>The problem</Eyebrow>
+          <Heading className="mt-2">A traditional sale puts decades of gain into one tax year</Heading>
+          <CardGrid items={PROBLEMS} cols="md:grid-cols-3" />
         </Container>
       </Section>
 
-      {/* The solution */}
-      <Section id="solution" tone="white">
+      {/* Tax mechanics */}
+      <Section id="tax" tone="white">
         <Container>
-          <div className="grid gap-x-12 gap-y-6 lg:grid-cols-2 lg:items-center">
+          <div className="grid gap-x-12 gap-y-6 lg:grid-cols-2 lg:items-start">
             <div>
-              <Eyebrow>The solution</Eyebrow>
-              <Heading className="mt-2">A 721 exchange, not a sale</Heading>
-              <p className="mt-4 text-[0.93rem] leading-relaxed text-[var(--mdh-ink)]">
-                Your client&apos;s building goes into its own partnership, in exchange for ownership units of the
-                same value, with no taxable event at closing. No capital gains. No depreciation recapture.
-              </p>
-              <p className="mt-3 text-[0.93rem] leading-relaxed text-[var(--mdh-ink)]">
-                They keep owning the building, passively, while we run it. The tax event that would have occurred at a sale is deferred entirely.
-              </p>
-              <div className="mt-5 border-t border-[var(--mdh-line)] pt-5">
-                <p className="text-[0.78rem] font-medium uppercase tracking-[0.15em] text-[var(--mdh-subtle)]">
-                  Key distinction
-                </p>
-                <p className="mt-2 text-[0.92rem] leading-relaxed text-[var(--mdh-ink)]">
-                  This is a contribution, not a sale. IRC Section 721 is the long-established part of the tax code
-                  that makes this possible. The tax event that would have occurred at sale is
-                  deferred entirely. Your client keeps 100% of what they built.
-                </p>
+              <Eyebrow>For your review</Eyebrow>
+              <Heading className="mt-2">How the tax mechanics work</Heading>
+              <div className="mt-2 space-y-1">
+                {TAX_MECHANICS.map((item) => (
+                  <div key={item.title} className="border-t border-[var(--mdh-line)] pt-5 first:border-t-0">
+                    <p className="text-[0.78rem] font-medium uppercase tracking-[0.15em] text-[var(--mdh-subtle)]">{item.title}</p>
+                    <p className="mt-2 text-[0.92rem] leading-relaxed text-[var(--mdh-ink)]">{item.body}</p>
+                  </div>
+                ))}
               </div>
             </div>
-            <div className="relative h-[320px] overflow-hidden lg:h-full lg:min-h-[360px]">
+            <div className="relative h-[320px] overflow-hidden lg:h-full lg:min-h-[420px]">
               <Image
                 src="/images/nb-greystone-row.jpg"
                 alt="Greystone and brick buildings on a tree-lined street"
@@ -175,73 +168,50 @@ export default function AdvisorsPage() {
               />
             </div>
           </div>
+          <Disclaimer className="mt-10 max-w-5xl border-t border-[var(--mdh-line)] pt-6" />
         </Container>
       </Section>
 
-      {/* For you + For your clients */}
+      {/* Four steps */}
       <Section>
         <Container>
-          <div className="grid gap-x-12 gap-y-6 md:grid-cols-2">
-            <div className="">
-              <Eyebrow>For you</Eyebrow>
-              <Heading className="mt-2">A stronger advisory relationship</Heading>
-              <div className="mt-5 space-y-4 border-t border-[var(--mdh-line)] pt-5">
-                {FOR_YOU.map((item) => (
-                  <div key={item.title} className="border-t border-[var(--mdh-line)] pt-5">
-                    <h3 className="font-display text-[1.15rem] font-normal leading-snug text-[var(--mdh-title)]">{item.title}</h3>
-                    <p className="mt-1.5 text-[0.88rem] leading-relaxed text-[var(--mdh-ink)]">{item.body}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
-
-            <div className="">
-              <Eyebrow>For your clients</Eyebrow>
-              <Heading className="mt-2">A tax-efficient transition to passive income</Heading>
-              <div className="mt-5 space-y-4 border-t border-[var(--mdh-line)] pt-5">
-                {FOR_CLIENTS.map((item) => (
-                  <div key={item.title} className="border-t border-[var(--mdh-line)] pt-5">
-                    <h3 className="font-display text-[1.15rem] font-normal leading-snug text-[var(--mdh-title)]">{item.title}</h3>
-                    <p className="mt-1.5 text-[0.88rem] leading-relaxed text-[var(--mdh-ink)]">{item.body}</p>
-                  </div>
-                ))}
-              </div>
-            </div>
+          <Eyebrow>Your client&apos;s view</Eyebrow>
+          <Heading className="mt-2">How a step-down sale works</Heading>
+          <div className="mt-10">
+            <FourSteps />
           </div>
+        </Container>
+      </Section>
+
+      {/* For your clients */}
+      <Section tone="white">
+        <Container>
+          <Eyebrow>For your clients</Eyebrow>
+          <Heading className="mt-2">More cash, with the gain timed to their tax picture</Heading>
+          <CardGrid items={FOR_CLIENTS} cols="md:grid-cols-3" />
         </Container>
       </Section>
 
       {/* Who we work with */}
-      <Section id="who-we-work-with" tone="white">
+      <Section id="who-we-work-with">
         <Container>
-          <div className="">
-            <Eyebrow>Who we work with</Eyebrow>
-            <Heading className="mt-2">Built for the advisors who know their clients best</Heading>
-            <div className="mt-6 grid gap-x-12 gap-y-2 sm:grid-cols-2">
-              {WHO_WE_WORK_WITH.map((item) => (
-                <div key={item.title} className="border-t border-[var(--mdh-line)] pt-5">
-                  <h3 className="font-display text-[1.15rem] font-normal leading-snug text-[var(--mdh-title)]">{item.title}</h3>
-                  <p className="mt-2 text-[0.9rem] leading-relaxed text-[var(--mdh-ink)]">{item.body}</p>
-                </div>
-              ))}
-            </div>
-          </div>
+          <Eyebrow>Who we work with</Eyebrow>
+          <Heading className="mt-2">Built for the advisors who know their clients best</Heading>
+          <CardGrid items={WHO_WE_WORK_WITH} cols="sm:grid-cols-2" />
         </Container>
       </Section>
 
       {/* How it works */}
-      <Section id="how-it-works">
+      <Section id="how-it-works" tone="white">
         <Container>
-          <div className="grid gap-10 lg:gap-14 lg:grid-cols-[1fr_0.9fr] lg:items-center">
+          <div className="grid gap-10 lg:grid-cols-[1fr_0.9fr] lg:items-center lg:gap-14">
             <div>
-              <Eyebrow>How it works</Eyebrow>
+              <Eyebrow>Working together</Eyebrow>
               <Heading className="mt-2">Three steps to a referral</Heading>
               <div className="mt-5 space-y-3">
                 {HOW_IT_WORKS.map((item) => (
                   <div key={item.step} className="flex gap-4 border-t border-[var(--mdh-line)] pt-5">
-                    <p className="shrink-0 text-[1.3rem] font-medium leading-none tracking-[-0.02em] text-[var(--mdh-line)]">
-                      {item.step}
-                    </p>
+                    <p className="shrink-0 text-[1.3rem] font-medium leading-none tracking-[-0.02em] text-[var(--mdh-line)]">{item.step}</p>
                     <div>
                       <p className="font-medium text-[var(--mdh-title)]">{item.title}</p>
                       <p className="mt-1 text-[0.88rem] leading-relaxed text-[var(--mdh-ink)]">{item.body}</p>
@@ -266,7 +236,7 @@ export default function AdvisorsPage() {
 
       <ClosingCta
         title="Have a client who might benefit?"
-        body="Reach out directly. We can walk through the 721 exchange structure with you and discuss whether it is a fit for your client's situation."
+        body="We'll walk through the tax mechanics with you and send our overview for CPAs."
         cta={{ href: "/contact", label: "Start a conversation" }}
       />
     </main>

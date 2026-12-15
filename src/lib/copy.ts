@@ -1,0 +1,184 @@
+/**
+ * Shared copy for the step-down sale positioning (December 2026).
+ *
+ * Source of truth: the Coulter worksheet (DRAFT_v3), the updated Building Worksheet TEMPLATE, and the
+ * positioning brief of December 15, 2026 with its same-day update. Change wording here, not on the pages.
+ *
+ * Claims rules: "more cash" is UPLIFT_RANGE, always hedged ("an estimated ... depending on the
+ * building"; approved by Jack on December 15). The tax claim is only ever TAX_CLAIM ("up to 50%"). Partial cash-outs always carry "subject to available
+ * cash", and exiting in full is always the owner's choice.
+ */
+
+export const ONE_LINER =
+  "We help long-term property owners maximize their cash when they sell their building.";
+
+export const HEADLINE = "Take home more cash.";
+
+export const UPLIFT_RANGE = "25–50%";
+
+export const WALK_AWAY =
+  "Let us help you walk away with more. Middle Door Homes structures your sale to help you keep more of what you've built, using a tax-efficient step-down strategy, plus building improvements that you benefit from.";
+
+export const WHO_WE_ARE =
+  "The step-down sale is designed to maximize your cash, through tax-efficient structuring and a value-add plan tailored to your property, from investors and operators who have done this at scale.";
+
+/** The only tax claim the site makes. Completes a sentence: "Spreading your sale ... has the potential to cut ..." */
+export const TAX_CLAIM = "has the potential to cut your effective tax rate by up to 50%";
+
+/** Short-form benefit callout. */
+export const TAX_CALLOUT = { title: "Lower tax rate", value: "Cut by up to 50%" };
+
+export const EXIT_TIMING = "Cash out fully from year 3 onwards, on your schedule.";
+
+export const CASH_OUT_TERMS =
+  "From year 3, you can cash out part of your stake once a year (subject to available cash). You can always choose to exit in full; you decide when the building is sold.";
+
+export const FOUR_STEPS = [
+  {
+    step: "01",
+    title: "Partner with Middle Door Homes",
+    body: "You move your building into a new LLC that you own and we manage. The move is structured to defer tax, and you become a passive investor.",
+  },
+  {
+    step: "02",
+    title: "Take part of your cash on day one",
+    body: "As soon as the building moves into the new LLC, you can begin to cash out your stake. You can adjust your day one cash based on your individual tax situation.",
+  },
+  {
+    step: "03",
+    title: "We improve the building",
+    body: "We write a plan for your building and carry it out: rents to market as leases turn, tighter expenses, and renovations where they pay back. No new cash from you, and no day-to-day work.",
+  },
+  {
+    step: "04",
+    title: "Exit on a tax-efficient schedule",
+    body: `${CASH_OUT_TERMS} Cash is taxed in the year you receive it, so spreading it out lets your CPA time gains around your tax bracket and other passive income or losses.`,
+  },
+];
+
+export const WHAT_WE_DO = [
+  {
+    title: "NOI optimization",
+    body: "Rents brought to market, expenses tightened, and leasing run on institutional systems.",
+  },
+  {
+    title: "Equity improvement",
+    body: "Targeted renovations that pay back, phased as tenants choose to move out.",
+  },
+  {
+    title: "Improved financing",
+    body: "Portfolio-scale relationships to improve terms on every building, with no debt for you to manage.",
+  },
+  {
+    title: "Tax-efficient exit",
+    body: "We help you cash out on your timeline, for a higher value and payments that fit your situation.",
+  },
+];
+
+export const CREDIBILITY = [
+  { value: "30,000+", label: "Units owned and operated" },
+  { value: "$10 Billion+", label: "Residential portfolio managed" },
+  { value: "20%+", label: "Return on $100M+ of capex" },
+];
+
+/** The worksheet template's illustrative example (Middle Door Homes_Building Worksheet_TEMPLATE.pptx). */
+export const EXAMPLE = {
+  valueToday: "$600K",
+  traditional: { cash: 460, taxes: 105, costs: 35 },
+  stepDown: { cash: 645, taxes: 70, costs: 35 },
+  difference: "$185K",
+  uplift: "+40%",
+  taxRateTraditional: "about 31%",
+  taxRateStepDown: "about 15%",
+};
+
+export const EXAMPLE_ASSUMPTIONS =
+  "Example figures assume a retired owner; step-down figures assume $25–50K a year of passive losses from other rentals, with totals running from no losses to $50K a year. Figures are round estimates and will differ for your building.";
+
+export const DISCLAIMER =
+  "For informational purposes only. Figures are illustrative estimates and will differ for your building. This is not an offer to sell or a solicitation to buy securities; any offer is made only through the contribution agreement and operating agreement for a specific property, to accredited investors, in reliance on an exemption from registration. Units in the LLC are not registered, have no public market, and may be transferred only as the operating agreement permits. Investment involves risk and returns are not guaranteed. Tax figures are estimates only and depend on your own facts; consult your CPA and attorney.";
+
+export const HOW_MDH_IS_PAID =
+  "A 1.5% annual fee on the building's net asset value, plus half of the value we create above the value we agree on at the start (net of debt & renovation costs). We never take your existing equity.";
+
+/** "For your CPA" (brief update, item 4). Use verbatim. */
+export const FOR_YOUR_CPA = [
+  {
+    title: "Tax and structure",
+    body: "The building moves into a new LLC through a Section 721 contribution, which is structured to defer tax. Spreading cash-outs from year 3 onwards lets your CPA time the gains around your tax bracket and any other passive income or losses.",
+  },
+  {
+    title: "Your equity",
+    body: "The building's starting value is agreed up front and stays yours. Renovations are financed inside the LLC with no cash from you. MDH earns an annual fee plus half of any value we create for you. All terms are clearly shared before you sign.",
+  },
+  {
+    title: "Your role & timing",
+    body: "You stay fully passive on day-to-day operational work. You can take out partial cash on day one. From year 3, you can cash out part of your stake once a year (subject to available cash). You can always choose to exit in full; you decide when the building is sold.",
+  },
+];
+
+/**
+ * Seller FAQ, word for word from the Building Worksheet TEMPLATE (page 4) and the broker deck
+ * (December 2026 v5), plus the mortgage answer confirmed on December 15. Edit there first, then here.
+ */
+export const SELLER_FAQ = [
+  {
+    group: "The structure",
+    items: [
+      {
+        q: "Do I still own my building?",
+        a: "Yes. You own the LLC that holds the building, and keep 100% ownership on day one. Middle Door Homes doesn\u2019t take any of your existing equity. Your share decreases as you cash out, and you exit completely once you've cashed out in full.",
+      },
+      {
+        q: "Is this seller financing?",
+        a: "No. In seller financing, you act as the lender on the purchase, taking on payment risk while losing out on the upside. We do the opposite \u2013 by keeping ownership of your building through the LLC while you cash out, you benefit from ongoing appreciation and cash flow while structuring a tax-efficient exit.",
+      },
+      {
+        q: "What happens to my mortgage?",
+        a: "Your existing loan is paid off on day one, so you have no debt to manage.",
+      },
+    ],
+  },
+  {
+    group: "Your cash out & taxes",
+    items: [
+      {
+        q: "When do I get my cash?",
+        a: "Take part of your cash on day one. Then, from year 3 onwards, sell the rest of your stake on your schedule. Own more than one building? We can shape one cash-out plan across all of them.",
+      },
+      {
+        q: "How much tax will I pay, and when will I pay it?",
+        a: "You pay tax on what you sell, as you take cash. Spreading your sale over several years, and around other losses, has the potential to cut your effective tax rate by up to 50%.",
+      },
+      {
+        q: "Who decides when the building is sold?",
+        a: "You do. We\u2019ll recommend the timing, but the building is only sold when you decide to sell.",
+      },
+      {
+        q: "Can I hold for the long term?",
+        a: "Yes. You can hold as long as you would like. Some owners choose this structure to pass a building to heirs, generally with a stepped-up tax basis, so the deferred tax may never be due.",
+      },
+    ],
+  },
+  {
+    group: "The partnership",
+    items: [
+      {
+        q: "What will you do with the building?",
+        a: "Upgrade units and, where possible, add new ones, bring rents to market as tenants move out, and tighten operations, all to raise the building\u2019s value. You benefit from this work while remaining fully passive.",
+      },
+      {
+        q: "What do I need to do day to day?",
+        a: "Nothing. We handle leasing, maintenance, repairs and financing; you receive regular updates & distributions.",
+      },
+      {
+        q: "How does Middle Door get paid?",
+        a: "A 1.5% annual fee on the building\u2019s net asset value, plus half of the value we create above the value we agree on at the start (net of debt & renovation costs). We never take your existing equity.",
+      },
+      {
+        q: "Who gets the building\u2019s cash flow?",
+        a: "Mostly you. After loan payments and an annual asset management fee, cash flow is paid on the share each of us holds. You start with 100% ownership, and your share decreases each time you cash out.",
+      },
+    ],
+  },
+];

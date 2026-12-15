@@ -11,11 +11,15 @@ Production-ready institutional marketing site for Middle Door Homes using Next.j
 ## Routes
 
 - `/` Home
-- `/about` About Us
-- `/asset-class` The Asset Class
-- `/team` Team
-- `/investor-login` Investor Login (placeholder login UI only)
+- `/how-it-works` How a step-down sale works
+- `/owners` For property owners
+- `/brokers` For brokers
+- `/advisors` For CPAs and advisors
+- `/about` About
 - `/contact` Contact
+- `/investor-login` Investor Login (placeholder login UI only)
+
+All shared wording (claims, steps, FAQ, disclaimer) lives in `src/lib/copy.ts`.
 
 ## Local Development
 

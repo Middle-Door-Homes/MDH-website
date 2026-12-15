@@ -2,14 +2,15 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { LogoRow } from "@/components/logo-row";
 import { ClosingCta, Container, Eyebrow, Heading, PageHero, Section } from "@/components/ui";
+import { WhatWeDo } from "@/components/step-down";
+import { ONE_LINER } from "@/lib/copy";
 
 export const metadata: Metadata = {
   title: "About Middle Door Homes",
   description:
-    "Middle Door Homes gives multifamily owners a way out of active management through a §721 exchange: keep your equity, defer the tax, and keep owning your building as a passive investor.",
+    "Middle Door Homes helps long-term property owners maximize their cash when they sell their building. Meet the team of investors and operators behind it.",
   alternates: { canonical: "/about" },
 };
-
 
 const TEAM = [
   {
@@ -28,13 +29,13 @@ const TEAM = [
     name: "Mike Rozovics",
     title: "Partner & EVP Operations",
     photo: "/images/mike-rozovics-v4.jpg",
-    bio: "Mike started his career working residential construction on the south side of Chicago. He went on to run asset management and capital programs for a $10B+ residential portfolio at Home Partners of America, directing renovation, construction, and income growth across dispersed portfolios at scale. That range, from individual units to portfolio-wide systems, is the operational core of what Middle Door brings to every contributed building.",
+    bio: "Mike started his career working residential construction on the south side of Chicago. He went on to run asset management and capital programs for a $10B+ residential portfolio at Home Partners of America, directing renovation, construction, and income growth across dispersed portfolios at scale. That range, from individual units to portfolio-wide systems, is the operational core of what Middle Door brings to every building we manage.",
   },
   {
     name: "Bob Sievewright",
     title: "Principal, Acquisitions",
     photo: "/images/bob-sievewright-v4.jpg",
-    bio: "Bob spent nearly fifteen years advising high-net-worth clients on their investments: as a financial advisor at Smith Barney, Vice President of Private Client Services at Bear Stearns, and Senior Vice President of Investments at Morgan Stanley. He went on to found Wright Advisory Group, a sales and business development consultancy. At Middle Door he leads owner, broker, and advisor relationships, bringing long-term owners a way out of active management that keeps their equity working.",
+    bio: "Bob spent nearly fifteen years advising high-net-worth clients on their investments: as a financial advisor at Smith Barney, Vice President of Private Client Services at Bear Stearns, and Senior Vice President of Investments at Morgan Stanley. He went on to found Wright Advisory Group, a sales and business development consultancy. At Middle Door he leads owner, broker, and advisor relationships, bringing long-term owners a way to sell that puts more cash in their pocket.",
   },
 ];
 
@@ -45,16 +46,16 @@ const PRINCIPLES = [
     body: "Not every owner is a good fit, and we will tell you that clearly. We want to understand your building, your financial situation, and your goals before recommending anything.",
   },
   {
-    title: "You transition out of operations completely",
-    body: "Once you partner with us, our team handles everything: tenants, maintenance, leasing, compliance. You receive quarterly distributions. That is the entire job.",
+    title: "You set the pace",
+    body: "You decide when to take cash and when the building is sold. We'll recommend the timing, but the decision is yours.",
   },
   {
     title: "Your returns should improve",
     body: "Experienced, full-time management finds income most individual owners leave on the table: lower operating costs, rents set to the market, and capital spent where it pays back.",
   },
   {
-    title: "We hold for the long term",
-    body: "We are not a fund with a clock running. We are building a durable housing business designed to generate growing passive income for owners over time.",
+    title: "We earn when you do",
+    body: "Our share comes only from value we create above your starting value. We never take your existing equity.",
   },
 ];
 
@@ -63,61 +64,19 @@ export default function AboutPage() {
     <main>
       <PageHero
         eyebrow="About"
-        title="A better next step for multifamily owners."
-        lead="Many multifamily owners have spent decades building equity and kept managing because there was no good way out: selling meant a large tax bill, and a 1031 meant another building to run. We built Middle Door Homes to change that."
+        title={ONE_LINER}
+        lead="A traditional sale taxes decades of gain in one year and leaves the upside to the next owner. We built Middle Door Homes to bring the step-down sale, common among large investors, to neighborhood multifamily real estate for the first time."
         image="/images/nb-garden-apartments.jpg"
         imageAlt="Two-story brick garden apartment building under mature oak trees"
       />
 
-      {/* What is a 721 exchange */}
+      {/* What we do */}
       <Section tone="white">
         <Container>
-          <div className="">
-            <Eyebrow>The 721 exchange</Eyebrow>
-            <Heading className="mt-3">A contribution, not a sale</Heading>
-            <div className="mt-5 grid gap-x-12 gap-y-2 md:grid-cols-2">
-              <div>
-                <h3 className="text-[0.96rem] font-medium text-[var(--mdh-title)]">
-                  How it works
-                </h3>
-                <p className="mt-2 text-[0.92rem] leading-relaxed text-[var(--mdh-ink)]">
-                  A 721 exchange is a long-established part of the tax code that allows your building to go into
-                  its own partnership in exchange for ownership units of the same value, with no taxable event at
-                  closing. No capital gains. No depreciation
-                  recapture.
-                </p>
-              </div>
-              <div>
-                <h3 className="text-[0.96rem] font-medium text-[var(--mdh-title)]">
-                  Why it matters
-                </h3>
-                <p className="mt-2 text-[0.92rem] leading-relaxed text-[var(--mdh-ink)]">
-                  Long-term owners carry decades of appreciation. Selling means a large, often
-                  unexpected tax bill, typically 30-40% of your gains. A 721 exchange
-                  defers that entirely. Your equity rolls forward intact.
-                </p>
-              </div>
-              <div>
-                <h3 className="text-[0.96rem] font-medium text-[var(--mdh-title)]">
-                  What you receive
-                </h3>
-                <p className="mt-2 text-[0.92rem] leading-relaxed text-[var(--mdh-ink)]">
-                  You keep owning your building through its own partnership. Our team manages everything,
-                  and you receive regular distributions. No tenant calls. No maintenance coordination.
-                  Truly passive income.
-                </p>
-              </div>
-              <div>
-                <h3 className="text-[0.96rem] font-medium text-[var(--mdh-title)]">
-                  Who it is for
-                </h3>
-                <p className="mt-2 text-[0.92rem] leading-relaxed text-[var(--mdh-ink)]">
-                  Multifamily investors with 2-49 unit holdings who have built meaningful embedded
-                  gains, want to exit active operations, and are looking for a tax-efficient way to
-                  reallocate their capital into passive income.
-                </p>
-              </div>
-            </div>
+          <Eyebrow>What we do</Eyebrow>
+          <Heading className="mt-3">We raise your building&apos;s value, then help you cash out</Heading>
+          <div className="mt-6">
+            <WhatWeDo />
           </div>
         </Container>
       </Section>
@@ -136,7 +95,7 @@ export default function AboutPage() {
               <p className="mt-4 text-[0.93rem] leading-relaxed text-[var(--mdh-ink)]">
                 Our team has operated 30,000+ homes at institutional scale, across some of the largest
                 residential platforms in the country. We bring that same operating playbook to every
-                multifamily building we own.
+                multifamily building we manage.
               </p>
             </div>
             <div className="relative h-[300px] overflow-hidden lg:h-full lg:min-h-[340px]">
@@ -217,9 +176,9 @@ export default function AboutPage() {
       </Section>
 
       <ClosingCta
-        title="See exactly how this works for you."
-        body="The full owner overview covers the 721 exchange step by step, what you receive, and what your income looks like going forward."
-        cta={{ href: "/owners", label: "Owner overview" }}
+        title="See what a step-down sale could mean for your building."
+        body="Four steps, a side-by-side example, and how the partnership works."
+        cta={{ href: "/how-it-works", label: "How it works" }}
       />
     </main>
   );

@@ -10,6 +10,7 @@ type RouteConfig = {
 
 const ROUTES: RouteConfig[] = [
   { path: "/",           priority: 1.0, changeFrequency: "weekly"  },
+  { path: "/how-it-works", priority: 0.9, changeFrequency: "monthly" },
   { path: "/owners",     priority: 0.9, changeFrequency: "monthly" },
   { path: "/brokers",    priority: 0.9, changeFrequency: "monthly" },
   { path: "/advisors",   priority: 0.9, changeFrequency: "monthly" },

@@ -5,7 +5,7 @@ import { ContactForm } from "@/components/contact-form";
 
 export const metadata: Metadata = {
   title: "Contact Us",
-  description: "Send Middle Door Homes your building address for a personalized valuation and proposal on a 721 exchange.",
+  description: "Send Middle Door Homes your building's address for a worksheet comparing your estimated cash in a traditional sale and a step-down sale.",
   alternates: { canonical: "/contact" },
 };
 
@@ -19,13 +19,13 @@ export default function ContactPage() {
               <Eyebrow>Contact</Eyebrow>
               <Heading className="mt-3">Contact Us</Heading>
               <Lead>
-                Whether you are a property owner exploring a 721 exchange, a real estate broker
-                representing a client&apos;s sale, or an advisor interested in learning more, we would be glad to connect.
+                Whether you&apos;re a property owner thinking about selling, a broker with a listing, or a CPA or
+                advisor with a client, we&apos;d be glad to connect.
               </Lead>
               <Lead>
-                For property owners, send us the address for a personalized, no-commitment
-                valuation and proposal, with a clear walkthrough of how the numbers work for your
-                situation. Use the form below or reach us at{" "}
+                Send us the address and we&apos;ll come back with your building worksheet: your estimated cash in a
+                traditional sale and in a step-down sale, at no cost and with no commitment. Use the form below or
+                reach us at{" "}
                 <a
                   href="tel:7084126898"
                   className="font-medium text-[var(--mdh-title)] underline-offset-2 hover:underline"
@@ -60,10 +60,10 @@ export default function ContactPage() {
         <Container>
           <div className="">
             <p className="text-[0.96rem] font-medium text-[var(--mdh-title)]">
-              Send us an address for a personalized valuation and proposal
+              Send us an address for your building worksheet
             </p>
             <p className="mt-1 text-[0.92rem] leading-relaxed text-[var(--mdh-ink)]">
-              An address is enough to start. We will come back with a number and walk you through how it works for your building.
+              An address is enough to start. We&apos;ll come back with your numbers and walk you through how a step-down sale works for your building.
             </p>
             <div className="mt-6 border-t border-[var(--mdh-line)] pt-6">
               <ContactForm />

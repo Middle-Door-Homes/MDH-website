@@ -22,7 +22,7 @@ const playfair = Playfair_Display({
 const SITE_URL = "https://www.middledoorhomes.com";
 const SITE_NAME = "Middle Door Homes";
 const DEFAULT_DESCRIPTION =
-  "Middle Door Homes helps multifamily owners transition from active landlord to passive investor through a tax-deferred 721 exchange, without triggering a taxable event.";
+  "Middle Door Homes helps long-term property owners maximize their cash when they sell their building, through a step-down sale.";
 const OG_IMAGE = {
   url: "/images/hero-redbrick.jpg",
   width: 1200,
@@ -38,16 +38,14 @@ export const metadata: Metadata = {
   },
   description: DEFAULT_DESCRIPTION,
   keywords: [
-    "721 exchange",
-    "UPREIT contribution",
+    "step-down sale",
+    "selling an apartment building",
+    "capital gains tax on a rental property sale",
+    "depreciation recapture",
     "small multifamily",
-    "passive income real estate",
-    "tax deferred real estate",
-    "landlord to passive investor",
-    "depreciation recapture deferral",
-    "operating partnership units",
-    "OP units",
     "multifamily property owners",
+    "sell multifamily building",
+    "stop being a landlord",
   ],
   authors: [{ name: SITE_NAME, url: SITE_URL }],
   creator: SITE_NAME,
@@ -104,11 +102,10 @@ const jsonLd = [
       name: "United States",
     },
     knowsAbout: [
-      "721 exchange",
-      "UPREIT",
+      "step-down sale",
       "small multifamily real estate",
-      "tax-deferred real estate transactions",
-      "operating partnership units",
+      "multifamily value-add",
+      "tax-efficient real estate exits",
     ],
     sameAs: [],
   },

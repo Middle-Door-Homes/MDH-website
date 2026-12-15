@@ -3,7 +3,7 @@ import { NextResponse } from "next/server";
 const TO = "acquisitions@middledoorhomes.com";
 const FROM = process.env.CONTACT_FROM_EMAIL ?? "Middle Door Homes Website <website@middledoorhomes.com>";
 
-const FIELDS = ["name", "email", "phone", "address", "units", "message"] as const;
+const FIELDS = ["name", "email", "phone", "address", "units", "listed", "message"] as const;
 type Field = (typeof FIELDS)[number];
 
 function clean(value: unknown, max = 2000) {
@@ -40,6 +40,7 @@ export async function POST(request: Request) {
     ["Phone", data.phone],
     ["Building address", data.address],
     ["Units", data.units],
+    ["Listed for sale", data.listed],
     ["What's prompting this", data.message],
   ];
   const text = rows.map(([k, v]) => `${k}: ${v || "-"}`).join("\n");
