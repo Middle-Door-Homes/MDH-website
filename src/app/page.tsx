@@ -404,7 +404,7 @@ export default function Home() {
         <Container className="relative py-24 md:py-32">
           <div className="mx-auto max-w-5xl text-center">
             <h2 className="font-display text-balance text-[1.75rem] font-normal leading-[1.1] tracking-[-0.01em] text-white md:text-[1.95rem] xl:text-[2.1rem]">
-              You built something real. Take home more of it.
+              You&apos;ve built something real. Take home more of it.
             </h2>
             <p className="mt-5 text-[0.98rem] leading-relaxed text-white/80">
               Send us an address, and we&apos;ll show you what a step-down sale could mean for your building.

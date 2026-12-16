@@ -391,7 +391,7 @@ export default function OwnersPage() {
       </Section>
 
       <ClosingCta
-        title="You built something real. Take home more of it."
+        title="You've built something real. Take home more of it."
         body="No obligation. We start with a conversation about your building and your goals, and give you an honest answer on whether a step-down sale is the right fit."
       />
     </main>
