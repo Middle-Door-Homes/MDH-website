@@ -98,7 +98,7 @@ export function CashComparison() {
     <div className="space-y-9">
       {rows.map((r) => (
         <div key={r.label}>
-          <div className="flex items-baseline justify-between gap-4">
+          <div className="flex flex-col gap-2 sm:flex-row sm:items-baseline sm:justify-between sm:gap-4">
             <p className="text-[0.75rem] font-medium uppercase tracking-[0.18em] text-[var(--mdh-subtle)]">{r.label}</p>
             <p className="font-display shrink-0 text-[1.75rem] leading-none text-[var(--mdh-title)] lining-nums">${r.cash}K</p>
           </div>
@@ -147,8 +147,26 @@ const COMPARISON_ROWS = [
 /** Traditional sale vs. step-down sale, row by row. */
 export function ComparisonTable() {
   return (
-    <div className="overflow-x-auto">
-      <table className="w-full min-w-[640px] text-[0.9rem]">
+    <>
+    <div className="divide-y divide-[var(--mdh-line)] border-y border-[var(--mdh-line)] md:hidden">
+      {COMPARISON_ROWS.map((row) => (
+        <div key={row.label} className="py-5">
+          <p className="font-display text-[1.1rem] leading-snug text-[var(--mdh-title)]">{row.label}</p>
+          <dl className="mt-3 grid gap-3 text-[0.93rem] leading-relaxed">
+            <div>
+              <dt className="text-[0.68rem] font-medium uppercase tracking-[0.14em] text-[var(--mdh-subtle)]">Traditional sale</dt>
+              <dd className="mt-0.5 text-[var(--mdh-ink)]">{row.traditional}</dd>
+            </div>
+            <div>
+              <dt className="text-[0.68rem] font-medium uppercase tracking-[0.14em]" style={{ color: BRASS }}>Step-down sale</dt>
+              <dd className="mt-0.5 font-medium text-[var(--mdh-title)]">{row.stepDown}</dd>
+            </div>
+          </dl>
+        </div>
+      ))}
+    </div>
+    <div className="hidden md:block">
+      <table className="w-full text-[0.9rem]">
         <thead>
           <tr className="border-b border-[var(--mdh-line)]">
             <th className="w-[30%] pb-3 pr-4 text-left" />
@@ -171,6 +189,7 @@ export function ComparisonTable() {
         </tbody>
       </table>
     </div>
+    </>
   );
 }
 

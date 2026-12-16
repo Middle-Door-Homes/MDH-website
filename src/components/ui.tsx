@@ -211,13 +211,13 @@ export function PageHero({
       {stats ? (
         <section className="relative z-10">
           <Container>
-            <div className="-mt-12 grid grid-cols-3 divide-x divide-[var(--mdh-line)] bg-white shadow-[0_24px_60px_rgba(18,29,41,0.14)] md:-mt-16">
+            <div className="-mt-12 grid divide-y divide-[var(--mdh-line)] bg-white shadow-[0_24px_60px_rgba(18,29,41,0.14)] sm:grid-cols-3 sm:divide-x sm:divide-y-0 md:-mt-16">
               {stats.map((s) => (
-                <div key={s.label} className="px-3 py-6 text-center md:px-8 md:py-8">
-                  <p className="font-display text-[1.5rem] leading-none text-[var(--mdh-title)] [font-variant-numeric:lining-nums] md:text-[1.8rem]">
+                <div key={s.label} className="flex items-center gap-5 px-5 py-5 sm:block sm:px-3 sm:py-6 sm:text-center md:px-8 md:py-8">
+                  <p className="font-display w-[8.5rem] shrink-0 text-[1.5rem] leading-[1.05] text-[var(--mdh-title)] [font-variant-numeric:lining-nums] sm:w-auto md:text-[1.8rem]">
                     {s.value}
                   </p>
-                  <p className="mt-2 text-[0.66rem] font-medium uppercase tracking-[0.14em] text-[var(--mdh-subtle)] md:text-[0.72rem]">
+                  <p className="text-[0.7rem] font-medium uppercase leading-snug tracking-[0.12em] text-[var(--mdh-subtle)] sm:mt-2 sm:text-[0.66rem] sm:tracking-[0.14em] md:text-[0.72rem]">
                     {s.label}
                   </p>
                 </div>

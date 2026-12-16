@@ -135,16 +135,16 @@ export default function Home() {
       {/* Key figures: floating panel overlapping the hero */}
       <section className="relative z-10">
         <Container>
-          <div className="-mt-12 grid grid-cols-3 divide-x divide-[var(--mdh-line)] bg-white shadow-[0_24px_60px_rgba(18,29,41,0.16)] md:-mt-20">
+          <div className="-mt-12 grid divide-y divide-[var(--mdh-line)] bg-white shadow-[0_24px_60px_rgba(18,29,41,0.16)] sm:grid-cols-3 sm:divide-x sm:divide-y-0 md:-mt-20">
             {THREE_PROOFS.map((item) => (
-              <div key={item.promise} className="px-3 py-6 text-center sm:px-8 sm:py-9 sm:text-left md:px-10 md:py-10">
+              <div key={item.promise} className="flex items-center gap-5 px-5 py-5 sm:block sm:px-8 sm:py-9 md:px-10 md:py-10">
                 <p className="hidden text-[0.7rem] font-medium uppercase tracking-[0.2em] sm:block" style={{ color: BRASS }}>
                   {item.promise}
                 </p>
-                <p className="font-display text-[1.6rem] leading-none text-[var(--mdh-title)] lining-nums sm:mt-4 sm:text-[1.8rem] md:text-[2rem]">
+                <p className="font-display w-[8.5rem] shrink-0 text-[1.5rem] leading-[1.05] text-[var(--mdh-title)] lining-nums sm:mt-4 sm:w-auto sm:text-[1.8rem] md:text-[2rem]">
                   {item.stat}
                 </p>
-                <p className="mt-2 text-[0.68rem] font-medium uppercase tracking-[0.12em] text-[var(--mdh-subtle)]">
+                <p className="text-[0.7rem] font-medium uppercase leading-snug tracking-[0.12em] text-[var(--mdh-subtle)] sm:mt-2 sm:text-[0.68rem]">
                   {item.statLabel}
                 </p>
                 <p className="mt-4 hidden text-[0.93rem] leading-relaxed text-[var(--mdh-ink)] sm:block md:text-[0.95rem]">{item.body}</p>
@@ -165,9 +165,9 @@ export default function Home() {
           className="object-cover object-[center_60%]"
         />
         <div className="absolute inset-0 bg-[rgba(14,22,32,0.55)]" />
-        <Container className="relative py-24 md:py-36">
+        <Container className="relative py-16 md:py-36">
           <Reveal>
-            <p className="font-display mx-auto max-w-6xl text-balance text-center text-[1.7rem] font-normal leading-[1.18] tracking-[-0.01em] text-white lining-nums md:text-[1.95rem] xl:text-[2.3rem]">
+            <p className="font-display mx-auto max-w-6xl px-3 text-balance text-center text-[1.35rem] font-normal leading-[1.3] sm:px-0 sm:text-[1.7rem] sm:leading-[1.18] tracking-[-0.01em] text-white lining-nums md:text-[1.95rem] xl:text-[2.3rem]">
               {PROBLEM}
             </p>
           </Reveal>

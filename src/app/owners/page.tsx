@@ -235,11 +235,11 @@ export default function OwnersPage() {
                 baths, tighter expenses, or even new units. Our team handles the renovation and the operations, without
                 new cash from you.
               </p>
-              <div className="mt-6 grid grid-cols-3 gap-4 border-t border-[var(--mdh-line)] pt-5">
+              <div className="mt-6 grid gap-4 border-t border-[var(--mdh-line)] pt-5 sm:grid-cols-3">
                 {CREDIBILITY.map((c) => (
-                  <div key={c.label}>
-                    <p className="font-display text-[1.4rem] leading-none text-[var(--mdh-title)] lining-nums">{c.value}</p>
-                    <p className="mt-2 text-[0.68rem] font-medium uppercase tracking-[0.12em] text-[var(--mdh-subtle)]">{c.label}</p>
+                  <div key={c.label} className="flex items-center gap-5 sm:block">
+                    <p className="font-display w-[8.5rem] shrink-0 text-[1.4rem] leading-none text-[var(--mdh-title)] lining-nums sm:w-auto">{c.value}</p>
+                    <p className="text-[0.68rem] font-medium uppercase leading-snug tracking-[0.12em] text-[var(--mdh-subtle)] sm:mt-2">{c.label}</p>
                   </div>
                 ))}
               </div>
