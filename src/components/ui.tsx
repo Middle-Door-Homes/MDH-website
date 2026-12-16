@@ -213,11 +213,11 @@ export function PageHero({
           <Container>
             <div className="-mt-12 grid divide-y divide-[var(--mdh-line)] bg-white shadow-[0_24px_60px_rgba(18,29,41,0.14)] sm:grid-cols-3 sm:divide-x sm:divide-y-0 md:-mt-16">
               {stats.map((s) => (
-                <div key={s.label} className="flex items-center gap-5 px-5 py-5 sm:block sm:px-3 sm:py-6 sm:text-center md:px-8 md:py-8">
-                  <p className="font-display w-[8.5rem] shrink-0 text-[1.5rem] leading-[1.05] text-[var(--mdh-title)] [font-variant-numeric:lining-nums] sm:w-auto md:text-[1.8rem]">
+                <div key={s.label} className="px-6 py-6 text-center sm:px-3 md:px-8 md:py-8">
+                  <p className="font-display text-[2rem] leading-none text-[var(--mdh-title)] [font-variant-numeric:lining-nums] sm:text-[1.5rem] md:text-[1.8rem]">
                     {s.value}
                   </p>
-                  <p className="text-[0.7rem] font-medium uppercase leading-snug tracking-[0.12em] text-[var(--mdh-subtle)] sm:mt-2 sm:text-[0.66rem] sm:tracking-[0.14em] md:text-[0.72rem]">
+                  <p className="mx-auto mt-2.5 max-w-[34ch] text-[0.72rem] font-medium uppercase leading-snug tracking-[0.14em] text-[var(--mdh-subtle)] sm:mt-2 sm:text-[0.66rem] md:text-[0.72rem]">
                     {s.label}
                   </p>
                 </div>

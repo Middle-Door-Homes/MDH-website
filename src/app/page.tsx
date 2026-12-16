@@ -137,14 +137,14 @@ export default function Home() {
         <Container>
           <div className="-mt-12 grid divide-y divide-[var(--mdh-line)] bg-white shadow-[0_24px_60px_rgba(18,29,41,0.16)] sm:grid-cols-3 sm:divide-x sm:divide-y-0 md:-mt-20">
             {THREE_PROOFS.map((item) => (
-              <div key={item.promise} className="flex items-center gap-5 px-5 py-5 sm:block sm:px-8 sm:py-9 md:px-10 md:py-10">
+              <div key={item.promise} className="px-6 py-6 text-center sm:px-8 sm:py-9 sm:text-left md:px-10 md:py-10">
                 <p className="hidden text-[0.7rem] font-medium uppercase tracking-[0.2em] sm:block" style={{ color: BRASS }}>
                   {item.promise}
                 </p>
-                <p className="font-display w-[8.5rem] shrink-0 text-[1.5rem] leading-[1.05] text-[var(--mdh-title)] lining-nums sm:mt-4 sm:w-auto sm:text-[1.8rem] md:text-[2rem]">
+                <p className="font-display text-[2rem] leading-none text-[var(--mdh-title)] lining-nums sm:mt-4 sm:text-[1.8rem] md:text-[2rem]">
                   {item.stat}
                 </p>
-                <p className="text-[0.7rem] font-medium uppercase leading-snug tracking-[0.12em] text-[var(--mdh-subtle)] sm:mt-2 sm:text-[0.68rem]">
+                <p className="mt-2.5 text-[0.72rem] font-medium uppercase leading-snug tracking-[0.14em] text-[var(--mdh-subtle)] sm:mt-2 sm:text-[0.68rem] sm:tracking-[0.12em]">
                   {item.statLabel}
                 </p>
                 <p className="mt-4 hidden text-[0.93rem] leading-relaxed text-[var(--mdh-ink)] sm:block md:text-[0.95rem]">{item.body}</p>
