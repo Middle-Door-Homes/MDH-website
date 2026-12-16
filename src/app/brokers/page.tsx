@@ -18,7 +18,7 @@ export const metadata: Metadata = {
 };
 
 const SELLERS_MAY = [
-  { title: "Dread the tax bill that comes with a sale", body: "Even a strong offer still means 30–40% of profits lost to taxes." },
+  { title: "Dread the tax bill that comes with a sale", body: "Even a strong offer still means 30-40% of profits lost to taxes." },
   { title: "Know the building needs work", body: "But may not want to take on a renovation." },
   { title: "Be tired of ongoing management", body: "Rent collection and repairs, plus a loan that will need to be refinanced." },
 ];

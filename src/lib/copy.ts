@@ -4,7 +4,7 @@
  * Source of truth: the Coulter worksheet (DRAFT_v3), the updated Building Worksheet TEMPLATE, and the
  * positioning brief of December 15, 2026 with its same-day update. Change wording here, not on the pages.
  *
- * Claims rules: "more cash" is always "up to 25–50%" (UPLIFT), with "depending on the building"
+ * Claims rules: "more cash" is always "up to 25-50%" (UPLIFT), with "depending on the building"
  * where there's room (approved by Jack on December 15). The tax claim is only ever TAX_CLAIM ("up to 50%"). Partial cash-outs always carry "subject to available
  * cash", and exiting in full is always the owner's choice.
  */
@@ -14,7 +14,7 @@ export const ONE_LINER =
 
 export const HEADLINE = "Take home more cash.";
 
-export const UPLIFT = "Up to 25–50%";
+export const UPLIFT = "Up to 25-50%";
 
 /** "Another option for owners with" any of these: the broker deck's qualifying list, in the owner's voice. */
 export const OWNERS_WITH = [
@@ -117,7 +117,7 @@ export const EXAMPLE = {
 };
 
 export const EXAMPLE_ASSUMPTIONS =
-  "Assumptions, from a recent owner worksheet: a married couple with $60K of other income and $25K a year of losses; a $600K building today, with $100K taken on day one and the rest in years 3–5; a $250K renovation adding a bedroom to each of the 4 units, and the building sold in year 5 for about $1.2M; a $75K tax basis and $150K of past depreciation. Tax includes federal gains, depreciation recapture, NIIT and Illinois tax. Round estimates that will differ for your building.";
+  "Assumptions, from a recent owner worksheet: a married couple with $60K of other income and $25K a year of losses; a $600K building today, with $100K taken on day one and the rest in years 3-5; a $250K renovation adding a bedroom to each of the 4 units, and the building sold in year 5 for about $1.2M; a $75K tax basis and $150K of past depreciation. Tax includes federal gains, depreciation recapture, NIIT and Illinois tax. Round estimates that will differ for your building.";
 
 /** The worksheet and broker deck disclaimer, word for word ("a specific property" in place of "this property"). */
 export const DISCLAIMER =
@@ -156,7 +156,7 @@ export const SELLER_FAQ = [
       },
       {
         q: "Is this seller financing?",
-        a: "No. In seller financing, you act as the lender on the purchase, taking on payment risk while losing out on the upside. We do the opposite \u2013 by keeping ownership of your building through the LLC while you cash out, you benefit from ongoing appreciation and cash flow while structuring a tax-efficient exit.",
+        a: "No. In seller financing, you act as the lender on the purchase, taking on payment risk while losing out on the upside. We do the opposite - by keeping ownership of your building through the LLC while you cash out, you benefit from ongoing appreciation and cash flow while structuring a tax-efficient exit.",
       },
       {
         q: "What happens to my mortgage?",
