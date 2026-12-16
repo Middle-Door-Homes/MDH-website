@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { ClosingCta, Container, Eyebrow, Heading, PageHero, Section } from "@/components/ui";
-import { Disclaimer, FourSteps } from "@/components/step-down";
+import { FourSteps } from "@/components/step-down";
 import { TAX_CALLOUT, UPLIFT } from "@/lib/copy";
 
 export const metadata: Metadata = {
@@ -174,7 +174,6 @@ export default function AdvisorsPage() {
               />
             </div>
           </div>
-          <Disclaimer className="mt-10 max-w-5xl border-t border-[var(--mdh-line)] pt-6" />
         </Container>
       </Section>
 

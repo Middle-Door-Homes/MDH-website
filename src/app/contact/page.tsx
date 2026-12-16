@@ -42,7 +42,7 @@ export default function ContactPage() {
                 .
               </Lead>
             </div>
-            <div className="relative h-[280px] overflow-hidden">
+            <div className="relative hidden h-[280px] overflow-hidden lg:block">
               <Image
                 src="/images/nb-entrance.jpg"
                 alt="Building entrance with stone steps and a wooden door"

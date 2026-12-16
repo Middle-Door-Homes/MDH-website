@@ -1,4 +1,4 @@
-import { DISCLAIMER, EXAMPLE, EXAMPLE_ASSUMPTIONS, FOR_YOUR_CPA, FOUR_STEPS, WHAT_WE_DO } from "@/lib/copy";
+import { EXAMPLE, EXAMPLE_ASSUMPTIONS, FOR_YOUR_CPA, FOUR_STEPS, WHAT_WE_DO } from "@/lib/copy";
 import { DoorIcon } from "./ui";
 
 const BRASS = "#b8894f";
@@ -121,16 +121,25 @@ export function CashComparison() {
           {EXAMPLE.taxRateTraditional} in a traditional sale.
         </span>
       </p>
-      <p className="text-[0.8rem] text-[var(--mdh-subtle)] lining-nums">
-        Step-down cash by year:{" "}
-        {EXAMPLE.byYear.map((y, i) => (
-          <span key={y.label}>
-            {i > 0 && " · "}
-            {y.label} +${y.cash}K
-          </span>
-        ))}
-      </p>
-      <p className="text-[0.75rem] leading-relaxed text-[var(--mdh-muted)]">{EXAMPLE_ASSUMPTIONS}</p>
+      <div>
+        <p className="text-[0.72rem] font-medium uppercase tracking-[0.16em] text-[var(--mdh-subtle)]">Step-down cash by year</p>
+        <div className="mt-3 grid grid-cols-4 divide-x divide-[var(--mdh-line)] border-y border-[var(--mdh-line)] lining-nums">
+          {EXAMPLE.byYear.map((y) => (
+            <div key={y.label} className="px-2 py-3 text-center">
+              <p className="text-[0.72rem] text-[var(--mdh-subtle)]">{y.label}</p>
+              <p className="font-display mt-1 text-[1.1rem] leading-none text-[var(--mdh-title)]">+${y.cash}K</p>
+            </div>
+          ))}
+        </div>
+      </div>
+      <details className="group text-[0.75rem] leading-relaxed text-[var(--mdh-muted)] sm:hidden">
+        <summary className="cursor-pointer list-none text-[0.8rem] font-medium text-[var(--mdh-title)] [&::-webkit-details-marker]:hidden">
+          <span className="group-open:hidden">See assumptions +</span>
+          <span className="hidden group-open:inline">Hide assumptions &minus;</span>
+        </summary>
+        <p className="mt-2">{EXAMPLE_ASSUMPTIONS}</p>
+      </details>
+      <p className="hidden text-[0.75rem] leading-relaxed text-[var(--mdh-muted)] sm:block">{EXAMPLE_ASSUMPTIONS}</p>
     </div>
   );
 }
@@ -247,9 +256,4 @@ export function ForYourCpa() {
       ))}
     </div>
   );
-}
-
-/** The standard disclaimer, for any page that shows figures or describes the structure. */
-export function Disclaimer({ className }: { className?: string }) {
-  return <p className={`text-[0.78rem] leading-relaxed text-[var(--mdh-muted)] ${className ?? ""}`.trim()}>{DISCLAIMER}</p>;
 }

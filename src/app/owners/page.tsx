@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { Button, ClosingCta, Container, Eyebrow, Heading, PageHero, Section } from "@/components/ui";
 import { FaqAccordion, type FaqGroup } from "@/components/faq";
-import { CashComparison, Disclaimer, ForYourCpa, FourSteps } from "@/components/step-down";
+import { CashComparison, ForYourCpa, FourSteps } from "@/components/step-down";
 import { CREDIBILITY, EXIT_TIMING, OWNERS_WITH, PROBLEM, SELLER_FAQ, TAX_CLAIM, UPLIFT } from "@/lib/copy";
 
 export const metadata: Metadata = {
@@ -386,7 +386,6 @@ export default function OwnersPage() {
           <div className="mt-6 border-t border-[var(--mdh-line)] pt-6">
             <FaqAccordion groups={OWNER_FAQ} />
           </div>
-          <Disclaimer className="mt-8 max-w-5xl" />
         </Container>
       </Section>
 

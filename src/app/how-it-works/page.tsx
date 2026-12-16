@@ -4,7 +4,6 @@ import { ClosingCta, Container, Eyebrow, Heading, PageHero, Section } from "@/co
 import {
   CashComparison,
   ComparisonTable,
-  Disclaimer,
   FourSteps,
   OwnershipDiagram,
   WhatWeDo,
@@ -172,7 +171,6 @@ export default function HowItWorksPage() {
             </Link>
             .
           </p>
-          <Disclaimer className="mt-10 max-w-5xl border-t border-[var(--mdh-line)] pt-6" />
         </Container>
       </Section>
 

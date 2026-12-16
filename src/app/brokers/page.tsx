@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { ClosingCta, Container, Eyebrow, Heading, PageHero, Section } from "@/components/ui";
 import { FaqAccordion, type FaqGroup } from "@/components/faq";
-import { CashComparison, Disclaimer, Doors } from "@/components/step-down";
+import { CashComparison, Doors } from "@/components/step-down";
 import { EXAMPLE, SELLER_FAQ, TAX_CALLOUT, UPLIFT } from "@/lib/copy";
 
 /*
@@ -322,7 +322,6 @@ export default function BrokersPage() {
           <div className="mt-6 border-t border-[var(--mdh-line)] pt-6">
             <FaqAccordion groups={SELLER_FAQ} />
           </div>
-          <Disclaimer className="mt-8 max-w-5xl" />
         </Container>
       </Section>
 

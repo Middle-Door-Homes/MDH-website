@@ -4,7 +4,7 @@ import Link from "next/link";
 import { Button, Container } from "@/components/ui";
 import { Reveal } from "@/components/reveal";
 import { LogoRow } from "@/components/logo-row";
-import { CashComparison, Disclaimer, Doors, FourSteps, WhatWeDo } from "@/components/step-down";
+import { CashComparison, Doors, FourSteps, WhatWeDo } from "@/components/step-down";
 import { EXAMPLE, HEADLINE, OWNERS_WITH, PROBLEM, TAGLINE, TAX_CLAIM, UPLIFT, WALK_AWAY, WHO_WE_ARE } from "@/lib/copy";
 
 export const metadata: Metadata = {
@@ -359,7 +359,7 @@ export default function Home() {
           <div className="mt-10 grid gap-10 md:grid-cols-3 md:gap-10">
             {AUDIENCE_CARDS.map((card, idx) => (
               <Link key={card.href} href={card.href} className="group flex flex-col">
-                <span className="relative mb-6 block aspect-[3/2] overflow-hidden">
+                <span className="relative mb-5 block aspect-[2/1] overflow-hidden md:mb-6 md:aspect-[3/2]">
                   <Image
                     src={AUDIENCE_IMAGES[idx]}
                     alt=""
@@ -381,12 +381,6 @@ export default function Home() {
             ))}
           </div>
           </Reveal>
-        </Container>
-      </section>
-
-      <section className="pb-12">
-        <Container>
-          <Disclaimer className="max-w-5xl border-t border-[var(--mdh-line)] pt-6" />
         </Container>
       </section>
 
