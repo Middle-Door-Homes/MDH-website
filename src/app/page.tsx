@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     absolute: "Middle Door Homes | Take home more cash when you sell your building",
   },
   description:
-    "We help long-term property owners maximize their cash when they sell their building. Take part of your cash on day one, typically up to 20-30%, and cash out the rest on your schedule.",
+    "We help long-term property owners maximize their cash when they sell their building. Take part of your cash on day one and cash out the rest on your schedule.",
   alternates: { canonical: "/" },
 };
 

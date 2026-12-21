@@ -8,7 +8,7 @@ import { CREDIBILITY, EXIT_TIMING, OWNERS_WITH, PROBLEM, SELLER_FAQ, TAX_CLAIM, 
 export const metadata: Metadata = {
   title: "The Step-Down Sale for Property Owners",
   description:
-    "Take home more cash when you sell your building. Take part of your cash on day one, typically up to 20-30%, step out of landlord work today, and cash out the rest on your schedule.",
+    "Take home more cash when you sell your building. Take part of your cash on day one, step out of landlord work today, and cash out the rest on your schedule.",
   alternates: { canonical: "/owners" },
 };
 
@@ -36,7 +36,7 @@ const SITUATIONS = [
   {
     title: "Listed, but not selling",
     body: "Your listing has sat, or the offers price in all the work the building needs.",
-    number: "Start your exit now, at a value agreed up front, with part of your cash on day one, typically up to 20-30%.",
+    number: "Start your exit now, at a value agreed up front, with part of your cash on day one.",
   },
   {
     title: "Planning a 1031",
@@ -149,7 +149,7 @@ export default function OwnersPage() {
         image="/images/nb-brick-threeflats.jpg"
         imageAlt="Brick three-flats on a tree-lined street"
         stats={[
-          { value: "Day one", label: "Take part of your cash, typically up to 20-30%" },
+          { value: "Day one", label: "Take part of your cash" },
           { value: "Year 3", label: "Cash out on your schedule" },
           { value: "30,000+", label: "Units owned and operated" },
         ]}

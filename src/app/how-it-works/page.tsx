@@ -13,7 +13,7 @@ import { CASH_OUT_TERMS, EXAMPLE, HOW_MDH_IS_PAID, TAX_CALLOUT, UPLIFT } from "@
 export const metadata: Metadata = {
   title: "How a Step-Down Sale Works",
   description:
-    "A step-down sale lets you take part of your cash on day one, typically up to 20-30%, and the rest on your schedule, while we improve your building. See how it compares with a traditional sale.",
+    "A step-down sale lets you take part of your cash on day one and the rest on your schedule, while we improve your building. See how it compares with a traditional sale.",
   alternates: { canonical: "/how-it-works" },
 };
 
@@ -59,7 +59,7 @@ export default function HowItWorksPage() {
         image="/images/nb-greystone-row.jpg"
         imageAlt="Greystone and brick buildings on a tree-lined street"
         stats={[
-          { value: "Day one", label: "Take part of your cash, typically up to 20-30%" },
+          { value: "Day one", label: "Take part of your cash" },
           { value: UPLIFT, label: "More cash, estimated" },
           { value: TAX_CALLOUT.value, label: TAX_CALLOUT.title },
         ]}
