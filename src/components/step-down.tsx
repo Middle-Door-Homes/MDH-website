@@ -152,7 +152,7 @@ export function CashComparison() {
 function Assumptions({ className }: { className?: string }) {
   return (
     <div className={className}>
-      <p>Assumptions, from a recent owner worksheet:</p>
+      <p>Assumptions:</p>
       <ul className="mt-1.5 space-y-1">
         {EXAMPLE_ASSUMPTIONS.map((a) => (
           <li key={a.label}>
