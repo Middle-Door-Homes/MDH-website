@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     absolute: "Middle Door Homes | Take home more cash when you sell your building",
   },
   description:
-    "We help long-term property owners maximize their cash when they sell their building. Take part of your cash on day one and cash out the rest on your schedule.",
+    "We help long-term property owners maximize their cash when they sell their building. Take part of your cash on day one, typically up to 20-30%, and cash out the rest on your schedule.",
   alternates: { canonical: "/" },
 };
 
@@ -26,8 +26,8 @@ const THREE_PROOFS = [
   {
     promise: "Start your exit today",
     stat: "Day one",
-    statLabel: "take part of your cash",
-    body: "Take part of your cash on day one, and hand off tenants, repairs and leasing the same day.",
+    statLabel: "take part of your cash, typically up to 20-30%",
+    body: "Take part of your cash on day one, typically up to 20-30%, and hand off tenants, repairs and leasing the same day.",
   },
   {
     promise: "Backed by operators",
@@ -51,7 +51,7 @@ const AUDIENCE_CARDS = [
     href: "/owners",
     eyebrow: "For property owners",
     title: "Take home more cash when you sell",
-    body: "Take part of your cash on day one, step out of landlord work today, and cash out the rest on your schedule.",
+    body: "Take part of your cash on day one, typically up to 20-30%, step out of landlord work today, and cash out the rest on your schedule.",
     cta: "See what you could take home",
   },
   {
@@ -203,8 +203,8 @@ export default function Home() {
               </p>
               <h2 className={`mt-4 ${SERIF_H2}`}>Another option for owners</h2>
               <p className="mt-6 text-[0.98rem] leading-relaxed text-[var(--mdh-ink)] md:text-[1rem]">
-                A step-down sale lets you take part of your cash on day one and the rest on your schedule, while we
-                improve the building.
+                A step-down sale lets you take part of your cash on day one, typically up to 20-30%, and the rest on your
+                schedule, while we improve the building.
               </p>
               <ul className="mt-8 border-t border-[var(--mdh-line)]">
                 {OWNERS_WITH.map((item) => (

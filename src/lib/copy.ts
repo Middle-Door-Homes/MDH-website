@@ -4,7 +4,7 @@
  * Source of truth: the Coulter worksheet (DRAFT_v3), the updated Building Worksheet TEMPLATE, and the
  * positioning brief of December 15, 2026 with its same-day update. Change wording here, not on the pages.
  *
- * Claims rules: "more cash" is always "up to 25-50%" (UPLIFT), with "depending on the building"
+ * Claims rules: "more cash" is always "up to 30-50%" (UPLIFT), with "depending on the building"
  * where there's room (approved by Jack on December 15). The tax claim is only ever TAX_CLAIM ("up to 50%"). Partial cash-outs always carry "subject to available
  * cash", and exiting in full is always the owner's choice.
  */
@@ -14,7 +14,7 @@ export const ONE_LINER =
 
 export const HEADLINE = "Take home more cash.";
 
-export const UPLIFT = "Up to 25-50%";
+export const UPLIFT = "Up to 30-50%";
 
 /** "Another option for owners with" any of these: the broker deck's qualifying list, in the owner's voice. */
 export const OWNERS_WITH = [
@@ -58,7 +58,7 @@ export const FOUR_STEPS = [
   {
     step: "02",
     title: "Take part of your cash on day one",
-    body: "As soon as the building moves into the new LLC, you can begin to cash out your stake. You can adjust your day one cash based on your individual tax situation.",
+    body: "Once the building is in the LLC, you can start cashing out your stake, typically up to 20-30%, adjusted to your tax situation.",
   },
   {
     step: "03",
@@ -97,31 +97,43 @@ export const CREDIBILITY = [
   { value: "20%+", label: "Return on $100M+ of capex" },
 ];
 
-/** The live example from the broker deck (December 2026 v5): a 4-flat in Evanston. */
+/** The example from the flyer and broker deck (December 2026): a $1M building. */
 export const EXAMPLE = {
-  valueToday: "$600K",
-  traditional: { cash: 460, taxes: 105, costs: 35 },
-  stepDown: { cash: 645, taxes: 70, costs: 35 },
-  difference: "$185K",
-  uplift: "+40%",
-  taxRateTraditional: "about 31%",
-  taxRateStepDown: "about 15%",
-  headline: "+$185K (+40%) more cash, at about half the tax.",
-  /** Cash by year in the step-down sale, $K. */
+  valueToday: "$1M",
+  traditional: { cash: 640, taxes: 200 },
+  stepDown: { cash: 850, taxes: 150 },
+  difference: "$210K",
+  uplift: "+33%",
+  taxRateTraditional: "about 25%",
+  taxRateStepDown: "about 17%",
+  headline: "+$210K (+33%) more cash, at about 30% lower tax.",
+  /** Step-down cash by year, after tax, $K. */
   byYear: [
-    { label: "Day one", cash: 95 },
-    { label: "Year 3", cash: 150 },
-    { label: "Year 4", cash: 140 },
-    { label: "Year 5 sale", cash: 260 },
-  ],
+    { label: "Day one", cash: 90 },
+    { label: "Years 1-2", note: "Distributions", cash: 45 },
+    { label: "Year 3", cash: 175 },
+    { label: "Year 4", cash: 165 },
+    { label: "Year 5 sale", cash: 375 },
+  ] as { label: string; note?: string; cash: number }[],
+  total: "$850K",
 };
 
-export const EXAMPLE_ASSUMPTIONS =
-  "Assumptions, from a recent owner worksheet: a married couple with $60K of other income and $25K a year of losses; a $600K building today, with $100K taken on day one and the rest in years 3-5; a $250K renovation adding a bedroom to each of the 4 units, and the building sold in year 5 for about $1.2M; a $75K tax basis and $150K of past depreciation. Tax includes federal gains, depreciation recapture, NIIT and Illinois tax. Round estimates that will differ for your building.";
+export const EXAMPLE_ASSUMPTIONS = [
+  { label: "Owners", text: "a married couple with $60K of other income and $25K a year of losses." },
+  { label: "Building", text: "worth $1M today, with $100K of existing debt." },
+  { label: "Cash timing", text: "$100K taken on day one ($90K after tax), with the rest in years 3-5." },
+  { label: "Renovation", text: "$250K." },
+  { label: "Exit", text: "the building is sold in year 5 for about $1.5M." },
+  { label: "Tax basis and depreciation", text: "a $125K tax basis and $250K of past depreciation." },
+  { label: "Fees", text: "includes Middle Door Homes' 1.5% annual fee and share of the value created." },
+  { label: "Tax scope", text: "federal gains, depreciation recapture, NIIT and Illinois tax." },
+];
 
-/** The worksheet and broker deck disclaimer, word for word ("a specific property" in place of "this property"). */
+export const EXAMPLE_CAVEAT = "Round estimates that will differ for your building.";
+
+/** The securities disclaimer, word for word (December 2026). */
 export const DISCLAIMER =
-  "Illustrative and for discussion only. Figures are round estimates and will differ for your building. This is not an offer to sell or a solicitation to buy securities; any offer is made only through the contribution agreement and operating agreement for a specific property, to accredited investors, in reliance on an exemption from registration. Units in the LLC are not registered, have no public market, and may be transferred only as the operating agreement permits. Investment involves risk and returns are not guaranteed. Tax figures are estimates only and depend on your own facts; consult your CPA and attorney.";
+  "Illustrative and for discussion only. This is not an offer to sell or a solicitation to buy securities; any offer is made only through the contribution agreement and LLC agreement for each property, to accredited investors, in reliance on an exemption from registration. LLC units are not registered, have no public market, and may be transferred only as the LLC agreement permits. Investment involves risk and returns are not guaranteed. Tax figures are estimates only and depend on your own facts; consult your CPA and attorney.";
 
 export const HOW_MDH_IS_PAID =
   "A 1.5% annual fee on the building's net asset value, plus half of the value we create above the value we agree on at the start (net of debt & renovation costs). We never take your existing equity.";
@@ -138,7 +150,7 @@ export const FOR_YOUR_CPA = [
   },
   {
     title: "Your role & timing",
-    body: "You stay fully passive on day-to-day operational work. You can take out partial cash on day one. From year 3, you can cash out part of your stake once a year (subject to available cash). You can always choose to exit in full; you decide when the building is sold.",
+    body: "You stay fully passive on day-to-day operational work. You can take out partial cash on day one, typically up to 20-30%. From year 3, you can cash out part of your stake once a year (subject to available cash). You can always choose to exit in full; you decide when the building is sold.",
   },
 ];
 
@@ -169,7 +181,7 @@ export const SELLER_FAQ = [
     items: [
       {
         q: "When do I get my cash?",
-        a: "Take part of your cash on day one. Then, from year 3 onwards, sell the rest of your stake on your schedule. Own more than one building? We can shape one cash-out plan across all of them.",
+        a: "Take part of your cash on day one, typically up to 20-30%. Then, from year 3 onwards, sell the rest of your stake on your schedule. Own more than one building? We can shape one cash-out plan across all of them.",
       },
       {
         q: "How much tax will I pay, and when will I pay it?",

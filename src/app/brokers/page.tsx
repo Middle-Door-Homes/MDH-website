@@ -45,7 +45,7 @@ const CLIENT_STEPS = [
   {
     step: "02",
     title: "Take cash on day one",
-    body: "They take part of their cash on day one, adjusted based on their individual situation.",
+    body: "They take part of their cash on day one, typically up to 20-30%, adjusted based on their individual situation.",
   },
   {
     step: "03",

@@ -1,4 +1,4 @@
-import { EXAMPLE, EXAMPLE_ASSUMPTIONS, FOR_YOUR_CPA, FOUR_STEPS, WHAT_WE_DO } from "@/lib/copy";
+import { EXAMPLE, EXAMPLE_ASSUMPTIONS, EXAMPLE_CAVEAT, FOR_YOUR_CPA, FOUR_STEPS, WHAT_WE_DO } from "@/lib/copy";
 import { DoorIcon } from "./ui";
 
 const BRASS = "#b8894f";
@@ -83,7 +83,7 @@ export function Doors({ audience = "owner" }: { audience?: "owner" | "client" })
 }
 
 /**
- * The worksheet example as two stacked bars: cash to the owner, taxes and closing costs.
+ * The worksheet example as two stacked bars: cash to the owner and taxes.
  * Bar widths share one scale (the step-down total), so the extra cash reads at a glance.
  */
 export function CashComparison() {
@@ -91,7 +91,7 @@ export function CashComparison() {
     { label: "Traditional sale", ...EXAMPLE.traditional, mdh: false },
     { label: "Step-down sale with Middle Door Homes", ...EXAMPLE.stepDown, mdh: true },
   ];
-  const max = Math.max(...rows.map((r) => r.cash + r.taxes + r.costs));
+  const max = Math.max(...rows.map((r) => r.cash + r.taxes));
   const pct = (n: number) => `${(n / max) * 100}%`;
 
   return (
@@ -105,10 +105,9 @@ export function CashComparison() {
           <div className="mt-4 flex h-3 w-full bg-[var(--mdh-title)]/5">
             <div className="h-full" style={{ width: pct(r.cash), background: r.mdh ? BRASS : "rgba(39,79,108,0.45)" }} />
             <div className="h-full bg-[#c9ced4]" style={{ width: pct(r.taxes) }} />
-            <div className="h-full bg-[#e3e6e9]" style={{ width: pct(r.costs) }} />
           </div>
           <p className="mt-2 text-[0.8rem] text-[var(--mdh-subtle)] lining-nums">
-            Cash to you ${r.cash}K &middot; taxes ${r.taxes}K &middot; closing costs ${r.costs}K
+            Cash to you ${r.cash}K &middot; taxes ${r.taxes}K
           </p>
         </div>
       ))}
@@ -122,30 +121,52 @@ export function CashComparison() {
         </span>
       </p>
       <div>
-        <p className="text-[0.72rem] font-medium uppercase tracking-[0.16em] text-[var(--mdh-subtle)]">Step-down cash by year</p>
-        <div className="mt-3 grid grid-cols-4 divide-x divide-[var(--mdh-line)] border-y border-[var(--mdh-line)] lining-nums">
+        <p className="text-[0.72rem] font-medium uppercase tracking-[0.16em] text-[var(--mdh-subtle)]">
+          Step-down cash by year, after tax
+        </p>
+        <div className="mt-3 grid grid-cols-5 divide-x divide-[var(--mdh-line)] border-y border-[var(--mdh-line)] lining-nums">
           {EXAMPLE.byYear.map((y) => (
-            <div key={y.label} className="px-2 py-3 text-center">
-              <p className="text-[0.72rem] text-[var(--mdh-subtle)]">{y.label}</p>
-              <p className="font-display mt-1 text-[1.1rem] leading-none text-[var(--mdh-title)]">+${y.cash}K</p>
+            <div key={y.label} className="flex flex-col px-1 py-3 text-center sm:px-2">
+              <p className="text-[0.68rem] leading-tight text-[var(--mdh-subtle)] sm:text-[0.72rem]">{y.label}</p>
+              {y.note ? <p className="text-[0.6rem] leading-tight text-[var(--mdh-muted)] sm:text-[0.66rem]">{y.note}</p> : null}
+              <p className="font-display mt-auto pt-1.5 text-[1rem] leading-none text-[var(--mdh-title)] sm:text-[1.1rem]">+${y.cash}K</p>
             </div>
           ))}
         </div>
+        <p className="mt-2 text-right text-[0.8rem] text-[var(--mdh-subtle)] lining-nums">
+          Total <span className="font-medium text-[var(--mdh-title)]">{EXAMPLE.total}</span>
+        </p>
       </div>
       <details className="group text-[0.75rem] leading-relaxed text-[var(--mdh-muted)] sm:hidden">
         <summary className="cursor-pointer list-none text-[0.8rem] font-medium text-[var(--mdh-title)] [&::-webkit-details-marker]:hidden">
           <span className="group-open:hidden">See assumptions +</span>
           <span className="hidden group-open:inline">Hide assumptions &minus;</span>
         </summary>
-        <p className="mt-2">{EXAMPLE_ASSUMPTIONS}</p>
+        <Assumptions className="mt-2" />
       </details>
-      <p className="hidden text-[0.75rem] leading-relaxed text-[var(--mdh-muted)] sm:block">{EXAMPLE_ASSUMPTIONS}</p>
+      <Assumptions className="hidden text-[0.75rem] leading-relaxed text-[var(--mdh-muted)] sm:block" />
+    </div>
+  );
+}
+
+function Assumptions({ className }: { className?: string }) {
+  return (
+    <div className={className}>
+      <p>Assumptions, from a recent owner worksheet:</p>
+      <ul className="mt-1.5 space-y-1">
+        {EXAMPLE_ASSUMPTIONS.map((a) => (
+          <li key={a.label}>
+            <span className="font-medium text-[var(--mdh-subtle)]">{a.label}:</span> {a.text}
+          </li>
+        ))}
+      </ul>
+      <p className="mt-1.5">{EXAMPLE_CAVEAT}</p>
     </div>
   );
 }
 
 const COMPARISON_ROWS = [
-  { label: "When you get cash", traditional: "All at once, at the sale", stepDown: "Part on day one, the rest from year 3, on your schedule" },
+  { label: "When you get cash", traditional: "All at once, at the sale", stepDown: "Part on day one, typically up to 20-30%, the rest from year 3, on your schedule" },
   { label: "How your gain is taxed", traditional: "All in one tax year", stepDown: "In the year you take each payment, so your CPA can time it" },
   { label: "Upside from improvements", traditional: "Goes to the buyer", stepDown: "You keep your starting value plus a share of the value we add" },
   { label: "Landlord work until you're out", traditional: "Yours, until the sale", stepDown: "None, from day one" },

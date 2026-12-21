@@ -37,7 +37,7 @@ const TAX_MECHANICS = [
   },
   {
     title: "Your client's role & timing",
-    body: "Your client stays fully passive on day-to-day operational work and can take out partial cash on day one. From year 3, they can cash out part of their stake once a year (subject to available cash). They can always choose to exit in full, and they decide when the building is sold.",
+    body: "Your client stays fully passive on day-to-day operational work and can take out partial cash on day one, typically up to 20-30%. From year 3, they can cash out part of their stake once a year (subject to available cash). They can always choose to exit in full, and they decide when the building is sold.",
   },
 ];
 
@@ -132,7 +132,7 @@ export default function AdvisorsPage() {
         <Container>
           <p className="font-display max-w-3xl text-[1.3rem] font-normal leading-[1.3] tracking-[-0.01em] text-[var(--mdh-title)] md:text-[1.6rem]">
             Many of your clients own a building with a large embedded gain. A step-down sale lets them take
-            part of their cash on day one and the rest over several years, so gains can land in years that fit their
+            part of their cash on day one, typically up to 20-30%, and the rest over several years, so gains can land in years that fit their
             bracket and passive losses.
           </p>
         </Container>
