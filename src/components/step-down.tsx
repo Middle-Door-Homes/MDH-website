@@ -121,49 +121,30 @@ export function CashComparison() {
         </span>
       </p>
       <div>
-        <p className="text-[0.72rem] font-medium uppercase tracking-[0.16em] text-[var(--mdh-subtle)]">
-          Step-down cash by year, after tax
-        </p>
+        <p className="text-[0.72rem] font-medium uppercase tracking-[0.16em] text-[var(--mdh-subtle)]">Step-down cash by year</p>
         <div className="mt-3 grid grid-cols-5 divide-x divide-[var(--mdh-line)] border-y border-[var(--mdh-line)] lining-nums">
           {EXAMPLE.byYear.map((y) => (
-            <div key={y.label} className="flex flex-col px-1 py-3 text-center sm:px-2">
-              <p className="text-[0.68rem] leading-tight text-[var(--mdh-subtle)] sm:text-[0.72rem]">{y.label}</p>
-              {y.note ? <p className="text-[0.6rem] leading-tight text-[var(--mdh-muted)] sm:text-[0.66rem]">{y.note}</p> : null}
-              <p className="font-display mt-auto pt-1.5 text-[1rem] leading-none text-[var(--mdh-title)] sm:text-[1.1rem]">+${y.cash}K</p>
+            <div key={y.label} className="px-1 py-3 text-center sm:px-2">
+              <p className="text-[0.72rem] text-[var(--mdh-subtle)]">{y.label}</p>
+              <p className="font-display mt-1 text-[1.05rem] leading-none text-[var(--mdh-title)] sm:text-[1.1rem]">+${y.cash}K</p>
             </div>
           ))}
         </div>
-        <p className="mt-2 text-right text-[0.8rem] text-[var(--mdh-subtle)] lining-nums">
-          Total <span className="font-medium text-[var(--mdh-title)]">{EXAMPLE.total}</span>
-        </p>
       </div>
       <details className="group text-[0.75rem] leading-relaxed text-[var(--mdh-muted)] sm:hidden">
         <summary className="cursor-pointer list-none text-[0.8rem] font-medium text-[var(--mdh-title)] [&::-webkit-details-marker]:hidden">
           <span className="group-open:hidden">See assumptions +</span>
           <span className="hidden group-open:inline">Hide assumptions &minus;</span>
         </summary>
-        <Assumptions className="mt-2" />
+        <p className="mt-2">{ASSUMPTIONS_TEXT}</p>
       </details>
-      <Assumptions className="hidden text-[0.75rem] leading-relaxed text-[var(--mdh-muted)] sm:block" />
+      <p className="hidden text-[0.75rem] leading-relaxed text-[var(--mdh-muted)] sm:block">{ASSUMPTIONS_TEXT}</p>
     </div>
   );
 }
 
-function Assumptions({ className }: { className?: string }) {
-  return (
-    <div className={className}>
-      <p>Assumptions:</p>
-      <ul className="mt-1.5 space-y-1">
-        {EXAMPLE_ASSUMPTIONS.map((a) => (
-          <li key={a.label}>
-            <span className="font-medium text-[var(--mdh-subtle)]">{a.label}:</span> {a.text}
-          </li>
-        ))}
-      </ul>
-      <p className="mt-1.5">{EXAMPLE_CAVEAT}</p>
-    </div>
-  );
-}
+/** The assumptions as one short paragraph of fine print. */
+const ASSUMPTIONS_TEXT = `Assumptions: ${EXAMPLE_ASSUMPTIONS.map((a) => `${a.label}: ${a.text}`).join(" ")} ${EXAMPLE_CAVEAT}`;
 
 const COMPARISON_ROWS = [
   { label: "When you get cash", traditional: "All at once, at the sale", stepDown: "Part on day one, typically up to 20-30%, the rest from year 3, on your schedule" },

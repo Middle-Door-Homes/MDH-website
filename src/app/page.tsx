@@ -26,7 +26,7 @@ const THREE_PROOFS = [
   {
     promise: "Start your exit today",
     stat: "Day one",
-    statLabel: "take part of your cash, typically up to 20-30%",
+    statLabel: "take part of your cash",
     body: "Take part of your cash on day one, typically up to 20-30%, and hand off tenants, repairs and leasing the same day.",
   },
   {

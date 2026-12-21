@@ -109,13 +109,12 @@ export const EXAMPLE = {
   headline: "+$210K (+33%) more cash, at about 30% lower tax.",
   /** Step-down cash by year, after tax, $K. */
   byYear: [
-    { label: "Year 1", note: "Day one plus operating cash", cash: 115 },
-    { label: "Year 2", note: "Operating cash", cash: 20 },
+    { label: "Year 1", cash: 115 },
+    { label: "Year 2", cash: 20 },
     { label: "Year 3", cash: 175 },
     { label: "Year 4", cash: 165 },
     { label: "Year 5 sale", cash: 375 },
-  ] as { label: string; note?: string; cash: number }[],
-  total: "$850K",
+  ],
 };
 
 export const EXAMPLE_ASSUMPTIONS = [
