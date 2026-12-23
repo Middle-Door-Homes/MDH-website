@@ -147,7 +147,7 @@ export function CashComparison() {
 const ASSUMPTIONS_TEXT = `Assumptions: ${EXAMPLE_ASSUMPTIONS.map((a) => `${a.label}: ${a.text}`).join(" ")} ${EXAMPLE_CAVEAT}`;
 
 const COMPARISON_ROWS = [
-  { label: "When you get cash", traditional: "All at once, at the sale", stepDown: "Part on day one, the rest from year 3, on your schedule" },
+  { label: "When you get cash", traditional: "All at once, at the sale", stepDown: "Part on day one, partial cash-outs from year 3, and a full exit whenever you choose" },
   { label: "How your gain is taxed", traditional: "All in one tax year", stepDown: "In the year you take each payment, so your CPA can time it" },
   { label: "Upside from improvements", traditional: "Goes to the buyer", stepDown: "You keep your starting value plus a share of the value we add" },
   { label: "Landlord work until you're out", traditional: "Yours, until the sale", stepDown: "None, from day one" },

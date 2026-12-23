@@ -44,7 +44,7 @@ export const TAX_CLAIM = "has the potential to cut your effective tax rate by up
 /** Short-form benefit callout. */
 export const TAX_CALLOUT = { title: "Lower tax rate", value: "Cut by up to 50%" };
 
-export const EXIT_TIMING = "Cash out fully from year 3 onwards, on your schedule.";
+export const EXIT_TIMING = "Partial cash-outs start in year 3, and you can always choose to exit in full.";
 
 export const CASH_OUT_TERMS =
   "From year 3, you can cash out part of your stake once a year (subject to available cash). You can always choose to exit in full; you decide when the building is sold.";
@@ -58,7 +58,7 @@ export const FOUR_STEPS = [
   {
     step: "02",
     title: "Take part of your cash on day one",
-    body: "Once the building is in the LLC, you can start cashing out your stake, typically up to 20-30%, adjusted to your tax situation.",
+    body: "Once the building is in the LLC, you can start cashing out your stake, typically 20-30% and up to about 45%, depending on the building. You can adjust the amount to your tax situation.",
   },
   {
     step: "03",
@@ -68,7 +68,7 @@ export const FOUR_STEPS = [
   {
     step: "04",
     title: "You exit on a tax-efficient schedule",
-    body: "You sell in pieces to minimize your tax burden. Because you own the building through an LLC, you can cash out in parts to recognize gain over time, which often reduces your tax burden by recognizing gain in years of otherwise low income or loss. You decide when the building is sold, and cash out from year 3 onwards, on your schedule (partial cash-outs are subject to available cash).",
+    body: "You sell in pieces to minimize your tax burden. Because you own the building through an LLC, you can cash out in parts to recognize gain over time, which often reduces your tax burden by recognizing gain in years of otherwise low income or loss. You decide when the building is sold. Partial cash-outs start in year 3, on your schedule (subject to available cash), and you can always choose to exit in full.",
   },
 ];
 
@@ -135,7 +135,7 @@ export const DISCLAIMER =
   "Illustrative and for discussion only. This is not an offer to sell or a solicitation to buy securities; any offer is made only through the contribution agreement and LLC agreement for each property, to accredited investors, in reliance on an exemption from registration. LLC units are not registered, have no public market, and may be transferred only as the LLC agreement permits. Investment involves risk and returns are not guaranteed. Tax figures are estimates only and depend on your own facts; consult your CPA and attorney.";
 
 export const HOW_MDH_IS_PAID =
-  "A 1.5% annual fee on the building's net asset value, plus half of the value we create above the value we agree on at the start (net of debt & renovation costs). We never take your existing equity.";
+  "We get paid as you make money: an annual fee of 1.5% of the building's net asset value for institutional asset management, transaction fees as part of closing costs, and half of the value we create above the agreed starting value, net of debt and renovation costs. We never take your existing equity.";
 
 /** "For your CPA" (brief update, item 4). Use verbatim. */
 export const FOR_YOUR_CPA = [
@@ -145,11 +145,11 @@ export const FOR_YOUR_CPA = [
   },
   {
     title: "Your equity",
-    body: "The building's starting value is agreed up front and stays yours. Renovations are financed inside the LLC with no cash from you. MDH earns an annual fee plus half of any value we create for you. All terms are clearly shared before you sign.",
+    body: "The building's starting value is agreed up front and stays yours. Renovations are financed inside the LLC with no cash from you. MDH earns an annual fee, transaction fees as part of closing costs, and half of any value we create for you. All terms are clearly shared before you sign.",
   },
   {
     title: "Your role & timing",
-    body: "You stay fully passive on day-to-day operational work. You can take out partial cash on day one, typically up to 20-30%. From year 3, you can cash out part of your stake once a year (subject to available cash). You can always choose to exit in full; you decide when the building is sold.",
+    body: "You stay fully passive on day-to-day operational work. You can take part of your cash on day one, typically 20-30% and up to about 45%, depending on the building. From year 3, you can cash out part of your stake once a year (subject to available cash). You can always choose to exit in full; you decide when the building is sold.",
   },
 ];
 
@@ -180,7 +180,7 @@ export const SELLER_FAQ = [
     items: [
       {
         q: "When do I get my cash?",
-        a: "Take part of your cash on day one, typically up to 20-30%. Then, from year 3 onwards, sell the rest of your stake on your schedule. Own more than one building? We can shape one cash-out plan across all of them.",
+        a: "Take part of your cash on day one, typically 20-30% and up to about 45%, depending on the building. Then, from year 3 onwards, sell the rest of your stake on your schedule. You can also choose to exit in full at any time.",
       },
       {
         q: "How much tax will I pay, and when will I pay it?",
@@ -209,11 +209,11 @@ export const SELLER_FAQ = [
       },
       {
         q: "How does Middle Door get paid?",
-        a: "A 1.5% annual fee on the building\u2019s net asset value, plus half of the value we create above the value we agree on at the start (net of debt & renovation costs). We never take your existing equity.",
+        a: HOW_MDH_IS_PAID,
       },
       {
         q: "Who gets the building\u2019s cash flow?",
-        a: "Mostly you. After loan payments and an annual asset management fee, cash flow is paid on the share each of us holds. You start with 100% ownership, and your share decreases each time you cash out.",
+        a: "Mostly you. After loan payments and the annual fee, cash flow is paid on the share each of us holds. You start with 100% ownership, and your share decreases each time you cash out.",
       },
     ],
   },

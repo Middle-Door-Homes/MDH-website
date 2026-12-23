@@ -145,7 +145,7 @@ export default function OwnersPage() {
       <PageHero
         eyebrow="For property owners"
         title="Take home more cash when you sell, and step out of landlord work today."
-        lead="A step-down sale lets you take part of your cash on day one, typically up to 20-30%, and the rest on your schedule, while we improve the building."
+        lead="A step-down sale lets you take part of your cash on day one, typically 20-30% and up to about 45%, depending on the building. You take the rest on your schedule, while we improve the building."
         image="/images/nb-brick-threeflats.jpg"
         imageAlt="Brick three-flats on a tree-lined street"
         stats={[
@@ -296,8 +296,8 @@ export default function OwnersPage() {
             <div>
               <h3 className="font-display text-[1.15rem] font-normal leading-snug text-[var(--mdh-title)]">Another option for owners</h3>
               <p className="mt-2 text-[0.9rem] leading-relaxed text-[var(--mdh-ink)]">
-                A step-down sale lets you take part of your cash on day one, typically up to 20-30%, and the rest on your
-                schedule, while we improve the building.
+                A step-down sale lets you take part of your cash on day one, typically 20-30% and up to about 45%, depending on the building. You take the rest on
+                your schedule, while we improve the building.
               </p>
               <ul className="mt-3 space-y-2">
                 {OWNERS_WITH.map((item) => (

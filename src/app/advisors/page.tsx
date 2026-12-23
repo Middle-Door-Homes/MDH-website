@@ -33,11 +33,11 @@ const TAX_MECHANICS = [
   },
   {
     title: "Your client's equity",
-    body: "The building's starting value is agreed up front and stays theirs. Renovations are financed inside the LLC with no cash from your client. MDH earns a 1.5% annual fee on net asset value plus half of any value we create above the starting value. All terms are clearly shared before signing.",
+    body: "The building's starting value is agreed up front and stays theirs. Renovations are financed inside the LLC with no cash from your client. MDH earns a 1.5% annual fee on net asset value, transaction fees as part of closing costs, and half of any value we create above the starting value. All terms are clearly shared before signing.",
   },
   {
     title: "Your client's role & timing",
-    body: "Your client stays fully passive on day-to-day operational work and can take out partial cash on day one, typically up to 20-30%. From year 3, they can cash out part of their stake once a year (subject to available cash). They can always choose to exit in full, and they decide when the building is sold.",
+    body: "Your client stays fully passive on day-to-day operational work. They can take part of their cash on day one, typically 20-30% and up to about 45%, depending on the building. From year 3, they can cash out part of their stake once a year (subject to available cash). They can always choose to exit in full, and they decide when the building is sold.",
   },
 ];
 
@@ -121,7 +121,7 @@ export default function AdvisorsPage() {
         image="/images/nb-courtyard.jpg"
         imageAlt="Brick courtyard apartment building with a garden walkway"
         stats={[
-          { value: "Year 3+", label: "Cash out fully, on their schedule" },
+          { value: "Year 3+", label: "Partial cash-outs, and a full exit any time" },
           { value: TAX_CALLOUT.value, label: TAX_CALLOUT.title },
           { value: "30,000+", label: "Units owned and operated" },
         ]}
@@ -132,7 +132,7 @@ export default function AdvisorsPage() {
         <Container>
           <p className="font-display max-w-3xl text-[1.3rem] font-normal leading-[1.3] tracking-[-0.01em] text-[var(--mdh-title)] md:text-[1.6rem]">
             Many of your clients own a building with a large embedded gain. A step-down sale lets them take
-            part of their cash on day one, typically up to 20-30%, and the rest over several years, so gains can land in years that fit their
+            part of their cash on day one, typically 20-30% and up to about 45%, depending on the building. They take the rest over several years, so gains can land in years that fit their
             bracket and passive losses.
           </p>
         </Container>
