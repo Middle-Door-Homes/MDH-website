@@ -8,7 +8,7 @@ import { ONE_LINER } from "@/lib/copy";
 export const metadata: Metadata = {
   title: "About Middle Door Homes",
   description:
-    "Middle Door Homes helps long-term property owners maximize their cash when they sell their building. Meet the team of investors and operators behind it.",
+    "Middle Door Homes helps property owners maximize their cash when they sell their building. Meet the team of investors and operators behind it.",
   alternates: { canonical: "/about" },
 };
 
@@ -35,7 +35,7 @@ const TEAM = [
     name: "Bob Sievewright",
     title: "Principal, Acquisitions",
     photo: "/images/bob-sievewright-v4.jpg",
-    bio: "Bob spent nearly fifteen years advising high-net-worth clients on their investments: as a financial advisor at Smith Barney, Vice President of Private Client Services at Bear Stearns, and Senior Vice President of Investments at Morgan Stanley. He went on to found Wright Advisory Group, a sales and business development consultancy. At Middle Door he leads owner, broker, and advisor relationships, bringing long-term owners a way to sell that puts more cash in their pocket.",
+    bio: "Bob spent nearly fifteen years advising high-net-worth clients on their investments: as a financial advisor at Smith Barney, Vice President of Private Client Services at Bear Stearns, and Senior Vice President of Investments at Morgan Stanley. He went on to found Wright Advisory Group, a sales and business development consultancy. At Middle Door he leads owner, broker, and advisor relationships, bringing owners a way to sell that puts more cash in their pocket.",
   },
 ];
 

@@ -22,7 +22,7 @@ const playfair = Playfair_Display({
 const SITE_URL = "https://www.middledoorhomes.com";
 const SITE_NAME = "Middle Door Homes";
 const DEFAULT_DESCRIPTION =
-  "Middle Door Homes helps long-term property owners maximize their cash when they sell their building, through a step-down sale.";
+  "Middle Door Homes helps property owners maximize their cash when they sell their building, through a step-down sale.";
 const OG_IMAGE = {
   url: "/images/hero-redbrick.jpg",
   width: 1200,

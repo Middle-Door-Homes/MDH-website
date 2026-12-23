@@ -10,7 +10,7 @@
  */
 
 export const ONE_LINER =
-  "We help long-term property owners maximize their cash when they sell their building.";
+  "We help property owners maximize their cash when they sell their building.";
 
 export const HEADLINE = "Take home more cash.";
 
